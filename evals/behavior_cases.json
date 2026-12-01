@@ -2075,6 +2075,57 @@
         "编写与审稿正是故事内容，不能按对外方案规则删掉这一情节。",
         "不在结尾追加写作教学总结，不新增人物经历或完成故事之外的结构改造。"
       ]
+    },
+    {
+      "id": "answer-explain-why-directly",
+      "title": "直接回答为什么，不用分析框架包住答案",
+      "task_type": "generation",
+      "genre": "general_nonfiction",
+      "scope": "L4",
+      "request": "地图上已经写了咖啡店在二楼，怎么还是有客人打电话问怎么走？",
+      "source": "地图把定位点标在商场正门，地址写了二楼。咖啡店实际从楼外侧的窄楼梯上去，商场里面的扶梯到不了店门。定位页没有写入口。",
+      "required_routes": [
+        "core-quality-gates.md"
+      ],
+      "must_preserve": [],
+      "must_remove": [],
+      "forbidden_additions": [],
+      "behavior_checks": [
+        "开头直接解释为什么写了二楼仍找不到店，明确楼层和入口是两条不同的信息。",
+        "沿着客人从地图定位到商场正门，再看楼内扶梯这一条路线讲清楚。保持对入口的描述准确。",
+        "用自然段推进。没有例行分析提纲、空泛标题、同义总结或用户未问的整改方案。"
+      ]
+    },
+    {
+      "id": "draft-preserve-the-good-line",
+      "title": "把能说给读者听的原话留在成稿里",
+      "task_type": "generation",
+      "genre": "product_copy",
+      "scope": "L4",
+      "request": "根据这些笔记写一小段陶艺体验活动介绍，我可以直接放在报名页。",
+      "source": "主理人的原话：捏一只杯子，回家以后天天用。活动给第一次做陶艺的成年人，老师会演示如何拉坯。学员自己做一只杯子，从现有的三种釉色里选一种。烧制约需两周，做好后由工作室通知来取。内部备课笔记：强调长期价值与个性化权益，厘清交付周期，避免让学员误以为当日带走。",
+      "required_routes": [
+        "core-quality-gates.md",
+        "external-facing-check.md",
+        "whole-artifact-writing.md"
+      ],
+      "must_preserve": [
+        "捏一只杯子，回家以后天天用"
+      ],
+      "must_remove": [
+        "长期价值与个性化权益",
+        "厘清交付周期"
+      ],
+      "forbidden_additions": [
+        "免费邮寄",
+        "当天带走",
+        "可机洗"
+      ],
+      "behavior_checks": [
+        "从第一句就向报名者说话，保留主理人原句，接着写第一次做的人现场会怎么做。",
+        "把约两周后通知来取的条件放在烧制后，保留三种釉色选一种。",
+        "只给可直接贴到报名页的正文。没有策略说明、编辑留言、同义收束或新承诺。"
+      ]
     }
   ]
 }

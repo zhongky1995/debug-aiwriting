@@ -1,6 +1,6 @@
 ---
 name: debug-aiwriting
-description: Diagnose, generate, rewrite, and audit Chinese writing for 去AI味、免责声明式表达、内容空洞、逻辑不完整、可读性差、修改跑偏 and voice alignment. Use for social and marketing copy, articles, reports, proposals/decks, scripts, and narrative work. Develop useful substance, coherent reasoning, and genre-appropriate expression while preserving facts and authorized scope.
+description: 写出自然、可直接使用的中文回答和成稿，诊断或改写模板化表达、内容空洞、逻辑跳步、免责声明腔和修改跑偏。适用于中文解释、文案、文章、报告、方案、讲稿与叙事写作。保留事实、表达者的声音和用户约定的修改范围。
 ---
 
 # Debug AI Writing
@@ -13,6 +13,12 @@ Use the strongest claim the material supports. Reasoning can add understanding w
 
 Preserve the intended genre and voice. Professional prose may remain professional; fiction may work through viewpoint and ambiguity. Clear meaning does not require colloquial language, a human subject in every sentence, or a ban on abstraction. Keep useful existing writing.
 
+## Write the answer or the draft the reader needs
+
+- **回答问题。** 直接给当前材料支持的判断，讲清楚为什么。需要例子时，用一个例子把关键关系讲透。小标题、列表和总结只在帮助读者查找、比较或行动时使用。后一句若只是在解释前一句已经说清的意思，就删掉。
+- **交付成稿。** 用户要一版可用的文案、讲稿或说明时，从第一句就对真正的读者说话。讲稿要能开口念，通知要能直接发，方案要让对方知道接下来会发生什么。用户给出的自然表达、具体场景和有力判断，合适就原样留下。把它们编进成稿时，保住人物、动作和结果，让读者能想到自己什么时候会遇到、会怎么用。
+- **交付前只读成稿。** 把笔记、大纲和审稿意见放在一边，从读者手上拿到的第一句开始读。凡是还需要用户代为改成读者口吻、把抽象分类还原成具体做法，或从说明里挑出能发的一段，就在交付前把那段写完。把必要条件写在会影响读者预期的位置。参见 [Reader-ready examples](references/core-quality-gates.md#reader-ready-examples)。
+
 ## Workflow
 
 Select the foundation, primary genre, and conditional references using the reading order below. Read them before the work they govern. Apply the workflow to the requested scope: a local correction needs only its surrounding context; a whole-document rewrite needs the complete candidate. These are editing operations, not required headings or a public checklist.
@@ -22,7 +28,7 @@ Select the foundation, primary genre, and conditional references using the readi
 3. **Check fidelity against the material.** Preserve required facts, actions, relationships, quantities, chronology, claim strength, and commitments. Fidelity does not require carrying every source detail or editing note into the artifact. An action that happened must remain an action, not merely an opportunity or a reason to act. Use [Correction Propagation](references/correction-propagation.md) for feedback; incorporate its substance into the text without narrating the exchange unless that exchange is the subject.
 4. **Edit the text as it will be read.** Set the source, plan, and repair list aside. Use only the finished text and the intended reader's background. Check grammar and word pairings in newly written, rephrased, and retained sentences using [Natural Chinese](references/core-quality-gates.md#natural-chinese-gate). Check what each verb acts on and what each modifier describes, especially in fresh wording when the source reads well. Read adjacent sentences together to resolve references and check that the reader has the premises and relationships they need at that point. Apply this pass to every genre, including scene directions and dialogue. Read dialogue in the speaker's voice and preserve deliberate omissions, pauses, and subtext. Fix problems in the text and reread each repair in context, then check changed meaning against the source. Keep editorial commentary only where it serves the reader's task. Finish when the reader's task is met and significant defects are resolved.
 
-5. **Have another agent edit the draft before delivery.** For generation and rewrite tasks that deliver finished text, give an independent agent in a fresh context only the draft and the editing brief. Have it correct grammar, word pairings, references, and continuity between actions directly in a draft copy or in the returned text. Preserve meaning, the speaker's voice, and deliberate omissions or ambiguity. Ask it to flag unclear intent separately when the draft alone cannot establish it. The writer integrates the edits, resolves flagged points against the source, and rereads the changed passages in context before delivering. If an independent agent is unavailable or cannot receive the draft, run the same final pass yourself and disclose the fallback outside the finished copy.
+5. **Use independent editing when it helps the finished draft.** For substantial generation or rewriting, consider a fresh reader when it can catch material issues and delegation is available and authorized. Give the reviewer only the draft and the editing brief. Ask for concrete edits to grammar, word pairings, references, and continuity, preserving meaning and voice. Resolve edits against the source and reread the changed passages in context. For a short answer or routine wording edit, use the draft-only pass directly. Describe the review process only when asked or when how the draft was checked materially affects its use.
 
 Keep working notes and review findings internal unless requested. A fluent explanation of the edits, a disappeared phrase, or a successful scan is not evidence that the final text works. Use the actual text to judge completion.
 
@@ -43,6 +49,7 @@ Authorization follows the user's request and earlier decisions, not a required l
 
 Task modes:
 
+- **Direct answer**: give the judgment and the explanation the question calls for. Use the relevant quality checks directly for short answers.
 - **Rewrite**: deliver the revised text, then brief notes only when useful.
 - **Generation**: establish purpose, reader, stance, evidence, and format before drafting.
 - **Voice/reference alignment**: extract only the requested dimensions before rewriting.
@@ -58,7 +65,7 @@ The shared task, scope, fidelity, and output rules in this entrypoint apply to e
 1. **Before composing:** read the foundation and the primary genre reference below. Add `whole-artifact-writing.md` for generation, authorized structural work, dense short copy, or revision drift; add reference/voice calibration when requested. Use `rewrite-playbook.md` for a substantial general rewrite or style extraction, not automatically for every genre.
 2. **Before editing a large artifact:** use `large-document-coverage.md` to inventory its required surfaces. For an authorized L3/L4 client-deck story repair, also use `client-deck-narrative-gate.md`. These govern coverage and structure without changing the chosen genre.
 3. **When feedback arrives:** use `correction-propagation.md` for a rejected expression, pattern, or missed analogue. Reconsider which related passages and references are affected while retaining the current purpose and accepted improvements. This supplements the genre reference rather than replacing it.
-4. **Before delivery:** complete the draft-only self-edit and independent edit above; for material handed to others, reapply `external-facing-check.md`. Consult `trace-patterns.json` only for residual surface issues after composition. Reuse guidance already read; reread affected references when the task or file changes.
+4. **Before delivery:** complete the draft-only self-edit and apply independent editing where useful, as above. For material handed to others, reapply `external-facing-check.md`. Consult `trace-patterns.json` only for residual surface issues after composition. Reuse guidance already read; reread affected references when the task or file changes.
 
 Read triggered guidance at the stage it governs; do not load every reference or impose a numerical cap. A long client proposal uses core, proposal, whole-work, and reader-fit guidance before composition, coverage for editing, and correction propagation after feedback. A social carousel uses social guidance; a local novel rewrite uses fiction and applicable correction guidance, not the proposal workflow.
 

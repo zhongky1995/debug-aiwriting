@@ -110,6 +110,14 @@ Keep natural abstract subjects and established technical relationships: “这�
 
 Judge language in its genre. A report, executable instruction, character's speech, and literary scene need different expression. Read the whole revised passage once more without the source or editing notes; check for lost reasoning, emphasis, and voice. Explaining why a few edits help is not evidence that the remaining wording works.
 
+### Reader-ready examples
+
+For a direct answer, start where the user's question starts. If they ask why customers still call after an order has been marked complete, the useful distinction belongs in the first sentence: “店员点‘完成’，只说明货已经备好。客户还不知道哪天能来取，所以电话还是会打过来。” If the user asks what to change, continue with who confirms the time and how the customer sees it. A list of communication problems and a closing restatement add no explanation to that example.
+
+In a course description, “对照产品承诺、现场记录和反馈，区分产品设计问题与宣传问题” can orient the writer. For the learner, use the actual decision: “游客说这团走得太累。是路排长了，还是报名时没说清楚要走多远？课上我们把招募文案、行程单和领队记录摆在一起，看看下一团要改哪儿。” If a user's notes already contain that question, keep it. Finishing the text should preserve the specificity already present in good notes and conversation.
+
+These examples illustrate where to put the judgment and how far to carry the explanation. Match the structure to the request. Longer analysis can require multiple examples, explicit qualifications, or headings that help readers compare genuinely different findings.
+
 ## Reader-Trust Gate
 
 Challenge interchangeable openings, category lists posing as examples, unsupported certainty, recommendations without reasons, and charts paraphrased without comparison or judgment. Do not explain one point three times as fact, interpretation, and takeaway. Retain the layer that adds understanding or changes a decision; preserve a synthesis when it actually combines the evidence.
