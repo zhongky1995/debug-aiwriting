@@ -96,6 +96,12 @@ Stop when the reader can follow the promised result and understand a relevant ch
 
 ## Natural Chinese Gate
 
+先判断这个场合里，作者和读者通常怎样谈论这件事。专业场合可以直接说“审核时限”“交付成本”“库存周转”。初次接触概念的人需要知道它影响什么。面对行家，反复把术语拆成口语动作，可能反而模糊了判断。
+
+- “让一条报修走到处理反馈”省略了责任与结果。服务说明可以写“维修完成后，物业会通知报修人确认”，前提是流程确实如此。若原文只说能查进度，就写“住户可以查看报修进度”。
+- “把响应延伸到客户还来得及解决问题的时候”要先找出有用的时间界限。若材料给出截单时间，写“补货建议要在当天截单前送达”。若只知道每月复盘可能太迟，写“缺货风险需要及时提醒，等到月度复盘可能错过补货时机”。
+- “接住、跟到、走完”在具体语境里可以自然成立。检查它们是否掩盖了需要交代的关系。“前台接到报修”和“系统把报修记录关联到工单”都可以保留。不要用词表代替语义判断。
+
 Read the exact wording separately from your account of what it meant. If defending a sentence requires a clearer paraphrase, rewrite from that meaning. Written prose need not imitate speech.
 
 - Check subject-predicate and verb-object fit, referents, and metaphors in the finished wording, including sentences retained from the source. For coordinated items sharing a predicate, check each pairing separately: an action and the information about that action may require different verbs.

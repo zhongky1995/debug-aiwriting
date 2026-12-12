@@ -1,7 +1,7 @@
 interface:
   display_name: "Debug AI Writing"
-  short_description: "修复内容空洞、逻辑跳步与免责声明式表达，写出有用、连贯、自然的中文"
-  default_prompt: "Use $debug-aiwriting to develop useful substance and coherent reasoning for the intended reader and genre. Repair the main writing failure, preserve facts and authorized scope, retain consequential qualifications, and deliver the strongest clean draft."
+  short_description: "提炼有依据的观点，理清信息主次与前后逻辑，写出符合读者和场合的自然中文"
+  default_prompt: "使用 $debug-aiwriting 按读者和文体检查内容、信息主次与表达，在约定范围内保留事实、判断和必要条件，直接交付可用的中文成稿。"
 
 policy:
   allow_implicit_invocation: true

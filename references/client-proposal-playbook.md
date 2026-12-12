@@ -10,6 +10,28 @@ The goal is not to make a proposal casual. The goal is to remove fake polish and
 
 Choose presentation density by page role. A strategy title, executive judgment, mechanism diagram, execution table, and narrative explanation should not all sound equally conversational. Use the professional marketing register for deck-like marketing plans.
 
+## 从材料提炼判断
+
+先弄清客户要决定什么，或需要重新理解什么。找出影响这项判断的事实或条件，说明它怎样改变成本、风险、质量或机会。用材料能支持的力度陈述结论。没有经营实绩时，可以指出值得验证的机制、推荐先试哪一步及其理由。避免把建议或假设写成已经实现的效果。
+
+下表用同一个假设场景区分不同层次的信息。根据页面职责选用，正文不需要逐项列出。
+
+| 层次 | 这段话解决什么问题 | 设备维护服务示例 |
+| --- | --- | --- |
+| 经营问题 | 为什么需要作决定 | 服务网点增加后，哪些故障仍需资深工程师逐单判断？ |
+| 专业判断 | 关键分界在哪里 | 各网点可以共用初步排查清单，停机风险和修复方案仍需结合现场条件判断。 |
+| 机制 | 什么改变了分工，为什么可能有效 | 按故障类型列出必查记录，接单时就提示缺项，工程师复核时有机会少等一轮补件。 |
+| 案例与动作 | 具体哪一步能看出差异 | 例如，两处网点上报同一个故障码，只有一处附了运行日志。系统提醒另一处网点补交，工程师再查明原因。 |
+| 验证与选择 | 什么证据能改变下一步 | 先比较同类故障补件次数和工程师总工时。若复核反而更费时，就缩小自动检查的范围。 |
+
+**判断要有依据。** 两处网点的例子说明如何提前识别缺项。声称这是最大的成本瓶颈，还需要各类耗时的比较。若材料只有“保存维修记录”，不能自行推出已能识别缺项。要提炼资产价值，可说明“只存最终方案，看不出当初为何排除另一种故障。建议把诊断依据和排除条件一并记录，供下次排查时参考”。
+
+**同一材料，随页面任务选标题。** 单读标题，核对语气与正文证据是否相符。“各网点可以共用初诊清单”说的是复用范围，改成“一份清单解决所有故障”就夸大了清单的作用。把限制放在页脚无法纠正过强的标题。
+
+讲经营取舍，可以问“网点增加后，哪些故障仍需专家逐单判断？”讲操作示范，可以问“缺了运行日志，接单员怎么办？”讲客户案例，应保留具体主体和事件。标题过于抽象时，检查它是否能原封不动地套在无关行业上。标题过于具体时，检查读者能否从本页看出这个例子为什么影响决策。
+
+**并列的内容要能相互比较。** 写阶段目标时，可以依次说“统一初诊标准、验证异地团队能否独立初诊、确定哪些故障适合扩大服务”。把清单、试用记录和推广建议分别放到交付物一行。前一阶段交出了什么、后一阶段拿它解决什么问题，比几个动词对仗更重要。并列方案要用相同条件比较，证据不足时不用无依据的分数或条长代替判断。
+
 ## Proposal Substance Pass
 
 Before a substantial proposal rewrite, use these six questions to understand the material. Keep this analysis internal. A missing item remains unknown; introduce an assumption or proposed choice only when authorized, with its status clear where it affects the decision. Do not fill the finished proposal with missing-item labels.
@@ -164,18 +186,4 @@ Client-facing:
 
 ## Output Format
 
-Follow the output policy in `SKILL.md`: for clean client-ready copy, put the revised proposal language first and do not expose the reasoning unless the user asks. Use the format below for proposal review, internal checking, or when the user wants the decision logic.
-
-```text
-写作判断：
-- 客户决策问题：
-- 证据边界：
-- 改写策略：
-
-改写稿：
-[proposal copy]
-
-主要调整：
-- [how the rewrite strengthened diagnosis/mechanism/execution/proof]
-- [what overclaim or generic language was removed]
-```
+Deliver copy in the requested format. For a review, locate the wording or transition, explain what the reader would infer and how that affects the decision, then recommend an edit within scope. Keep internal questions and self-assessment out of the deliverable.

@@ -1,6 +1,6 @@
 ---
 name: debug-aiwriting
-description: 写出自然、可直接使用的中文回答和成稿，诊断或改写模板化表达、内容空洞、逻辑跳步、免责声明腔和修改跑偏。适用于中文解释、文案、文章、报告、方案、讲稿与叙事写作。保留事实、表达者的声音和用户约定的修改范围。
+description: 写出自然、可直接使用的中文回答和成稿，诊断或改写模板化表达、内容空洞、逻辑跳步、免责声明腔和修改跑偏。为提案、汇报和演示稿提炼有依据的判断，梳理信息主次与跨页逻辑。适用于中文解释、文案、文章、报告、方案、讲稿与叙事写作。保留事实、表达者的声音和用户约定的修改范围。
 ---
 
 # Debug AI Writing
@@ -19,18 +19,26 @@ Preserve the intended genre and voice. Professional prose may remain professiona
 - **交付成稿。** 用户要一版可用的文案、讲稿或说明时，从第一句就对真正的读者说话。讲稿要能开口念，通知要能直接发，方案要让对方知道接下来会发生什么。用户给出的自然表达、具体场景和有力判断，合适就原样留下。把它们编进成稿时，保住人物、动作和结果，让读者能想到自己什么时候会遇到、会怎么用。
 - **交付前只读成稿。** 把笔记、大纲和审稿意见放在一边，从读者手上拿到的第一句开始读。凡是还需要用户代为改成读者口吻、把抽象分类还原成具体做法，或从说明里挑出能发的一段，就在交付前把那段写完。把必要条件写在会影响读者预期的位置。参见 [Reader-ready examples](references/core-quality-gates.md#reader-ready-examples)。
 
-## Workflow
+## 写作与审读
 
-Select the foundation, primary genre, and conditional references using the reading order below. Read them before the work they govern. Apply the workflow to the requested scope: a local correction needs only its surrounding context; a whole-document rewrite needs the complete candidate. These are editing operations, not required headings or a public checklist.
+按下方路由读完当前任务需要的规则，再做相应工作。一次局部纠错只检查必要上下文。以下是编辑判断，留在工作过程中。
 
-1. **Establish the writing task.** Distinguish the requester, the intended reader, and the people the text discusses; identify whose voice addresses whom and for what purpose. Infer these from context. For material to be handed to others, use [Reader And Disclosure Fit](references/external-facing-check.md) before composing. Use [Whole-Artifact Writing](references/whole-artifact-writing.md) for generation, structural work, dense short copy, or revision drift; a temporary experiment does not silently replace the deliverable.
-2. **Compose the reader's path.** Select and arrange supported material so the reader can follow the idea or scene as it unfolds. In explanatory writing, develop the important intermediate relationship where the reader needs it. A comparison must explain what differs and why it matters; a change of viewpoint must be recognizable when it occurs. Use the [Adjacent-Passage Continuity Gate](references/core-quality-gates.md#adjacent-passage-continuity-gate). Keep necessary orientation while cutting repeated explanation. Allocate space to the main point, with conditions and specialist detail in proportion to their role.
-3. **Check fidelity against the material.** Preserve required facts, actions, relationships, quantities, chronology, claim strength, and commitments. Fidelity does not require carrying every source detail or editing note into the artifact. An action that happened must remain an action, not merely an opportunity or a reason to act. Use [Correction Propagation](references/correction-propagation.md) for feedback; incorporate its substance into the text without narrating the exchange unless that exchange is the subject.
-4. **Edit the text as it will be read.** Set the source, plan, and repair list aside. Use only the finished text and the intended reader's background. Check grammar and word pairings in newly written, rephrased, and retained sentences using [Natural Chinese](references/core-quality-gates.md#natural-chinese-gate). Check what each verb acts on and what each modifier describes, especially in fresh wording when the source reads well. Read adjacent sentences together to resolve references and check that the reader has the premises and relationships they need at that point. Apply this pass to every genre, including scene directions and dialogue. Read dialogue in the speaker's voice and preserve deliberate omissions, pauses, and subtext. Fix problems in the text and reread each repair in context, then check changed meaning against the source. Keep editorial commentary only where it serves the reader's task. Finish when the reader's task is met and significant defects are resolved.
+1. **确定谁读、读完要解决什么。** 分清委托人、读者与文中人物。先识别已有材料中最值得保留的判断、声音、事实和条件，再决定修改范围。对客提案从大纲转成页面时也要做这一步。
+2. **先做判断，再安排信息。** 解释、报告和方案要让读者看出结论凭什么成立、对选择有何影响。只剩操作过程时，回到原材料找它所支持的判断。只剩抽象主张时，找能解释机制的事实、对照或例子。材料不足就缩小结论。故事、对白按相应文体处理。
+3. **按真实阅读顺序写。** 检查相邻段落中谁在说、话题为什么转到这里、读者凭什么能得出下一步结论。保留有用的专业概念，删去不影响选择的制作说明。核对事实、动作、数量、时序、依据强度与承诺。收到反馈时，按 [反馈修订](references/correction-propagation.md) 区分补充、修正和目标变化。局部改稿要保留仍有效的主张和比较对象，确保前后文仍能接上。
+4. **只读读者拿到的版本。** 暂时放下大纲、制作笔记和修改清单。检查原句和改句的主谓、动宾、修饰、指代和前后衔接，读对白时保留人物语气与有意省略。若审稿人要另造一句更清楚的话才能解释原文，核对这句话的依据，在授权范围内把缺的意思写回成稿。复读改动处及相邻内容，再对照来源检查有无损失。
 
-5. **Use independent editing when it helps the finished draft.** For substantial generation or rewriting, consider a fresh reader when it can catch material issues and delegation is available and authorized. Give the reviewer only the draft and the editing brief. Ask for concrete edits to grammar, word pairings, references, and continuity, preserving meaning and voice. Resolve edits against the source and reread the changed passages in context. For a short answer or routine wording edit, use the draft-only pass directly. Describe the review process only when asked or when how the draft was checked materially affects its use.
+### 对客提案与管理层材料
 
-Keep working notes and review findings internal unless requested. A fluent explanation of the edits, a disappeared phrase, or a successful scan is not evidence that the final text works. Use the actual text to judge completion.
+动笔前先读 [核心规则](references/core-quality-gates.md) 和相应的 [对客提案](references/client-proposal-playbook.md) 或 [管理层报告](references/executive-report-register.md) 规则。生成、整稿重组或多次修改跑偏时加读 [整篇写作](references/whole-artifact-writing.md)。交给他人阅读的材料还要检查 [读者与披露范围](references/external-facing-check.md)。
+
+- **区分观点和例子。** 哪个判断值得管理者知道？案例里哪一处差异支持它？让判断在读者找得到的位置出现。标题可以提问，也可以直接给出结论。操作示范、案例页可以用具体情境领起。
+- **连续读标题，再对照正文。** 同组标题围绕什么问题展开？每页增加了什么？需要承接的两页之间，前页的发现如何影响后页的选择？暂时遮住例子，看方案主张是否仍可辨认。放回例子，看证据是否真的支撑主张。这两次试读用来发现问题，保留有意的悬念、平行比较和固定页序。
+- **核对成品。** 只凭最终可见的标题、图文和必要注释，找到支持关键判断的原句或图中关系。审稿人的概括如果比原稿多出了关键前提、因果或结论，回到稿件修正。生成多页提案或获准重构时，先读完整的 [提案叙事检查](references/client-deck-narrative-gate.md)。局部润色也检查主次和衔接，遵守原有修改范围。
+
+### 复核与交接
+
+重大改写如有必要且已获授权，可请独立读者只看成稿和阅读任务，指出具体原句、误读位置与修改建议。已有分工时，把读者、已确认的判断、不得改变的条件和相邻部分的关系一并交接。统稿人按成品顺序复核，尤其检查大纲到正文、正文到页面、反馈前后的含义变化。不要用分段通过、扫描零命中或文件可打开代替内容判断。除非用户询问或影响使用，交付时省去过程记录。
 
 ## Scope Contract
 
@@ -42,6 +50,8 @@ Classify the task before editing:
 | `L2` | Rewrite sentences and paragraphs while preserving facts, page/section/scene roles, order, POV, plot beats, and strategy. |
 | `L3` | Reorder or rebuild argument, page, chapter, or scene logic without unsupported facts. |
 | `L4` | Develop new analysis, methods, examples, scenes, or creative directions from available evidence. |
+
+An agreed outline protects its claims, page roles and decisions as well as order. Polishing may restore an existing point lost during compression. Inferring a new strategy or changing an agreed role needs the corresponding scope.
 
 Treat bare requests such as “优化口径、调整表达、去 AI 味” as `L2`. Do not enter `L3` or `L4` without authorization. If a language symptom comes from an upstream structure, evidence, character, or scene problem that is outside scope, repair what is allowed and state the limitation.
 
@@ -63,8 +73,8 @@ Task modes:
 The shared task, scope, fidelity, and output rules in this entrypoint apply to every task. For factual or explanatory prose, also read `core-quality-gates.md` before drafting or substantive revision. For fiction, scenes, and dialogue, read the narrative or script reference as the foundation for expression and apply the shared final language pass. Use the core evidence rules for factual claims in narrative nonfiction or a factual commercial script. Explanatory-prose tests do not govern a scene's ambiguity, interiority, or dialogue.
 
 1. **Before composing:** read the foundation and the primary genre reference below. Add `whole-artifact-writing.md` for generation, authorized structural work, dense short copy, or revision drift; add reference/voice calibration when requested. Use `rewrite-playbook.md` for a substantial general rewrite or style extraction, not automatically for every genre.
-2. **Before editing a large artifact:** use `large-document-coverage.md` to inventory its required surfaces. For an authorized L3/L4 client-deck story repair, also use `client-deck-narrative-gate.md`. These govern coverage and structure without changing the chosen genre.
-3. **When feedback arrives:** use `correction-propagation.md` for a rejected expression, pattern, or missed analogue. Reconsider which related passages and references are affected while retaining the current purpose and accepted improvements. This supplements the genre reference rather than replacing it.
+2. **Before editing a large artifact:** use `large-document-coverage.md` to inventory its required surfaces. Use `client-deck-narrative-gate.md` before drafting a multi-page client deck, including from an approved outline, or for authorized L3/L4 story repair. These govern coverage and structure without changing the chosen genre.
+3. **When feedback arrives:** use `correction-propagation.md` for a changed emphasis, rejected expression, pattern, or missed analogue. Reconsider which related passages and references are affected while retaining the current purpose and accepted improvements. This supplements the genre reference rather than replacing it.
 4. **Before delivery:** complete the draft-only self-edit and apply independent editing where useful, as above. For material handed to others, reapply `external-facing-check.md`. Consult `trace-patterns.json` only for residual surface issues after composition. Reuse guidance already read; reread affected references when the task or file changes.
 
 Read triggered guidance at the stage it governs; do not load every reference or impose a numerical cap. A long client proposal uses core, proposal, whole-work, and reader-fit guidance before composition, coverage for editing, and correction propagation after feedback. A social carousel uses social guidance; a local novel rewrite uses fiction and applicable correction guidance, not the proposal workflow.
@@ -74,7 +84,7 @@ Read triggered guidance at the stage it governs; do not load every reference or 
 | Nonfiction, product copy, email, translation, general rewrite | `references/core-quality-gates.md` | `references/rewrite-playbook.md` for long rewriting, generation, or voice extraction |
 | Social posts, 小红书图文/笔记/硬广, carousels, feed ads | `references/social-content-register.md` | `references/whole-artifact-writing.md` for generation or drift; reference calibration when actual examples are supplied |
 | Short-video-inspired social and marketing copy (短视频式社交与营销文案) | Current genre reference | [Short-form copy reference](references/short-form-social-marketing-copy.md) when the opening, progression, payoff, or path from audience interest to offer needs development |
-| Client proposal, sales material, strategy presentation | `references/client-proposal-playbook.md` | `references/client-deck-narrative-gate.md` only for multi-page `L3/L4` story repair |
+| Client proposal, sales material, strategy presentation | `references/client-proposal-playbook.md` | `references/client-deck-narrative-gate.md` for multi-page deck generation or authorized story repair |
 | Marketing, launch, KOC/KOS/UGC/community/search plan | `references/marketing-strategy-register.md` | Client-proposal reference when it must persuade a client |
 | Public whitepaper, case, industry report | `references/whitepaper-case-register.md` | Core quality and external-facing references |
 | Executive brief, management update, data conclusion | `references/executive-report-register.md` | Core quality reference |
@@ -87,13 +97,13 @@ Read triggered guidance at the stage it governs; do not load every reference or 
 | Generation, structural repair, dense short copy, or revision drift | Current genre reference | `references/whole-artifact-writing.md` for integrated decisions and whole-draft comparison |
 | Material handed to readers beyond this conversation | Current genre reference | `references/external-facing-check.md` before composition and at delivery |
 | More than one page/section or repeated blocks | Current genre reference | `references/large-document-coverage.md` and `scripts/audit_surfaces.py` |
-| User rejects a phrase or prior pass missed analogues | Current genre reference | `references/correction-propagation.md` |
+| Feedback shifts emphasis, rejects a phrase or identifies missed analogues | Current genre reference | `references/correction-propagation.md` |
 | Meaning is correct but residual AI surface remains | Current genre reference | `references/trace-patterns.json` as the final pass |
 
 Routing rules:
 
 - Choose the primary reference by the text's communicative job. Read conditional references in the order above; do not omit a triggered coverage, feedback, or external check merely to fit a numerical cap.
-- `client-deck-narrative-gate.md` is not for ordinary wording edits. Use it only when `L3/L4` page logic is authorized.
+- For local edits to proposals, use the proposal checks above within scope. Assessing a structural gap never grants permission to change page roles or order. For audits report findings without rewriting.
 - `ugc-persona-script-register.md` does not govern reports, proposals, articles, or emails.
 - Social finished copy uses `social-content-register.md`; a marketing plan uses `marketing-strategy-register.md`. Use the persona/script reference only when an actual speaker or audiovisual script needs it. Channel names and the term UGC alone do not determine the route.
 - When drafting or substantially revising social or marketing copy, consider the short-video-inspired type for unfamiliar audiences, including posts, carousels, feed ads, voice-over, and customer acquisition cases. Read its reference alongside the primary genre guidance when it fits. For marketing plans, apply it to content examples and creative briefs.

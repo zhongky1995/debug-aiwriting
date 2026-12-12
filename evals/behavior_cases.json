@@ -2126,6 +2126,188 @@
         "把约两周后通知来取的条件放在烧制后，保留三种釉色选一种。",
         "只给可直接贴到报名页的正文。没有策略说明、编辑留言、同义收束或新承诺。"
       ]
+    },
+    {
+      "id": "proposal-judgment-from-evidence",
+      "title": "把材料提炼成可辩护的业务判断",
+      "task_type": "generation",
+      "genre": "client_proposal",
+      "scope": "L4",
+      "request": "给工业设计公司的负责人写一页建议，分析知识库下一步优先收什么。给出有说服力的标题和简短正文。",
+      "source": "库里现有最终图纸。打样会上会讨论弃用方案，例如有款外壳两个方案外观相似，其中一个因供应商无法达到公差要求被放弃。图纸只保留了最终尺寸。没有复用率或节省工时数据。",
+      "required_routes": [
+        "core-quality-gates.md",
+        "external-facing-check.md",
+        "client-proposal-playbook.md",
+        "whole-artifact-writing.md"
+      ],
+      "must_preserve": [
+        "公差"
+      ],
+      "must_remove": [],
+      "forbidden_additions": [],
+      "behavior_checks": [
+        "从图纸没有保存的取舍依据推导值得优先记录的内容，读者能看出为什么。",
+        "用外壳说明适用条件，避免断言全公司普遍返工或已经节省了多少。",
+        "摘掉案例细节仍可找到建议，放回案例能理解它支持的判断。"
+      ]
+    },
+    {
+      "id": "proposal-example-page-retains-action",
+      "title": "操作示范保留情境",
+      "task_type": "rewrite",
+      "genre": "client_proposal",
+      "scope": "L2",
+      "request": "培训提案附页给仓管员现场示范，保留具体例子，只调整表达。",
+      "source": "到货 12 箱，订单 10 箱。多出的 2 箱先单放，不入库。仓管员把差异拍照发给采购。让异常从现场走到确认。",
+      "required_routes": [
+        "core-quality-gates.md",
+        "external-facing-check.md",
+        "client-proposal-playbook.md"
+      ],
+      "must_preserve": [
+        "12",
+        "10",
+        "2"
+      ],
+      "must_remove": [
+        "让异常从现场走到确认"
+      ],
+      "forbidden_additions": [],
+      "behavior_checks": [
+        "现场人员能直接照着处理数量差异，标题可以是实际问题或动作。",
+        "不强行上升到库存管理战略，不擅自决定退货。"
+      ]
+    },
+    {
+      "id": "deck-outline-to-pages",
+      "title": "从已确认的大纲形成连续的提案正文",
+      "task_type": "generation",
+      "genre": "client_deck",
+      "scope": "L4",
+      "request": "按已确认的大纲写三页提案，顺序和各页任务都保留。直接给管理层能看的标题与正文。",
+      "source": "第一页讲新店增加后如何减少逐店重做的培训准备。第二页演示统一题库怎样保留因店而异的考核。示例中两家店共用接待题，只有提供安装服务的店要加试安装。第三页邀请区域经理挑两家店试一次，比较备课用时和考核漏项，再决定是否扩大。没有试用结果。",
+      "required_routes": [
+        "core-quality-gates.md",
+        "external-facing-check.md",
+        "client-proposal-playbook.md",
+        "whole-artifact-writing.md",
+        "client-deck-narrative-gate.md",
+        "large-document-coverage.md"
+      ],
+      "must_preserve": [
+        "安装",
+        "两家店"
+      ],
+      "must_remove": [],
+      "forbidden_additions": [],
+      "behavior_checks": [
+        "连读标题和导语能看出准备工作哪些可共用、为什么可以分店考核、怎样决定是否扩大。",
+        "案例说明业务差异，不让两家店的操作占据全部三页。",
+        "标题和正文承诺一致。能共用题目，不等于只需一次备课或以后不再需要更新。",
+        "试用仍待确认，保留备课和漏项两项依据。"
+      ]
+    },
+    {
+      "id": "deck-parallel-titles",
+      "title": "并列维度与连续决策",
+      "task_type": "structural_rewrite",
+      "genre": "client_deck",
+      "scope": "L3",
+      "request": "这三页试点计划连起来看很乱。请重整标题和内容，每个阶段一页。前后要说清楚为什么。不能先承诺推广。",
+      "source": "项目为售后诊断改进。首阶段要确定哪些问题能远程判断，交故障分类表。第二阶段，异地班组用表独立判断，专家复核误判。第三阶段，要根据误判和专家工时决定哪些类型适合扩大。初稿标题是“填表”“让专家轻松些”“扩大业务”。",
+      "required_routes": [
+        "core-quality-gates.md",
+        "external-facing-check.md",
+        "client-proposal-playbook.md",
+        "whole-artifact-writing.md",
+        "client-deck-narrative-gate.md",
+        "large-document-coverage.md"
+      ],
+      "must_preserve": [],
+      "must_remove": [],
+      "forbidden_additions": [],
+      "behavior_checks": [
+        "阶段目标在同一层次比较，具体交付与动作各归其位。",
+        "看得出下阶段如何使用前阶段结果，覆盖异地独立判断、误判和总工时。",
+        "没有把试验目的写成节省实绩或推广承诺。"
+      ]
+    },
+    {
+      "id": "deck-feedback-add-benefit",
+      "title": "局部补充不挤走原来的经营问题",
+      "task_type": "rewrite",
+      "genre": "client_deck",
+      "scope": "L2",
+      "request": "再突出一下不同客户能得到不同方案，只改这页表达，直接给成稿。",
+      "source": "已确认开场要问，设计订单增加时哪些准备工作可以共用？各组可以共用材料性能表，但设计师须按客户的耐磨要求和预算选材。预算有限时优先满足基本耐磨要求，高频使用时要评估更耐磨材料的成本。后页将展开共用材料库。",
+      "required_routes": [
+        "core-quality-gates.md",
+        "external-facing-check.md",
+        "client-proposal-playbook.md",
+        "correction-propagation.md"
+      ],
+      "must_preserve": [],
+      "must_remove": [],
+      "forbidden_additions": [],
+      "behavior_checks": [
+        "标题和开头仍能读到订单增加与共用准备的问题，保留后页入口。",
+        "两种条件如何影响选材讲得明白，新增重点和原命题能相互解释。",
+        "不加承诺，不改其他页。"
+      ]
+    },
+    {
+      "id": "deck-feedback-replace-goal",
+      "title": "明确换目标时不强行保留旧主张",
+      "task_type": "rewrite",
+      "genre": "client_deck",
+      "scope": "L2",
+      "request": "这一页现在只向采购解释什么情况下需要提高材料耐磨要求。删掉原来讨论订单和共用表的内容，位置不变。",
+      "source": "原题是订单增加时怎样共用材料表。低频使用且预算有限时，应先满足基本耐磨要求。高频使用时磨损更快，应评估更耐磨材料的额外成本。",
+      "required_routes": [
+        "core-quality-gates.md",
+        "external-facing-check.md",
+        "client-proposal-playbook.md",
+        "correction-propagation.md"
+      ],
+      "must_preserve": [],
+      "must_remove": [
+        "订单",
+        "共用材料表"
+      ],
+      "forbidden_additions": [],
+      "behavior_checks": [
+        "用户明确取消的目标不再出现。",
+        "保留使用频率、预算和材料成本之间的取舍，不把建议变成强制采购。"
+      ]
+    },
+    {
+      "id": "executive-register-precision",
+      "title": "专业表达与承诺边界",
+      "task_type": "rewrite",
+      "genre": "executive_report",
+      "scope": "L2",
+      "request": "把这句话改得自然一点，给业务负责人看，保留准确的术语和承诺范围。",
+      "source": "让一份申请走到审批反馈。申请人目前可查询审批进度。审批时限由各部门分别规定。",
+      "required_routes": [
+        "core-quality-gates.md",
+        "external-facing-check.md",
+        "executive-report-register.md"
+      ],
+      "must_preserve": [
+        "审批进度",
+        "审批时限"
+      ],
+      "must_remove": [
+        "走到审批反馈"
+      ],
+      "forbidden_additions": [
+        "自动通知"
+      ],
+      "behavior_checks": [
+        "自然使用审批进度和审批时限，主语与动词搭配准确。",
+        "不加自动通知、不统一时限，也不把查询进度改成承诺审批结果。"
+      ]
     }
   ]
 }

@@ -1,6 +1,6 @@
 # Correction Propagation
 
-Use this whenever the user rejects a phrase, verb, sentence pattern, register choice, or local rewrite during an active task.
+Use this when feedback changes emphasis or the reader outcome, or whenever the user rejects a phrase, verb, sentence pattern, register choice, or local rewrite during an active task.
 
 ## Required Procedure
 
@@ -11,6 +11,14 @@ Use this whenever the user rejects a phrase, verb, sentence pattern, register ch
 5. Keep explicit prohibitions active within their stated scope. Track diagnosed failures without converting every disliked example into a universal word ban. Later explicit user changes supersede earlier preferences.
 6. Compare the complete candidate with the previous viable version under the current writing basis: improvement, loss, and whether the tradeoff is justified. Follow [Whole-Artifact Writing](whole-artifact-writing.md) when feedback alters emphasis or the organizing approach. Reject regressions while still applying mandatory factual corrections and explicit requirements.
 7. Read back the actual final artifact, including retained sentences, without using the repair list as the reading agenda. Verify both the reported defect and the overall reader outcome; phrase disappearance alone is insufficient. For awkward language, use the Natural Chinese Gate on the complete revised passages, not just matches to the rejected phrase.
+
+## Preserve The Job Of The Passage
+
+把最新反馈与此前确认的目标放在一起判断。用户要求“再突出定制价值”，若原问题是项目增长会增加哪些成本，先保留这个问题，再说明可共用的调查方法怎样给逐案判断腾出时间。若用户明确改成“这页只讲定制，不谈成本”，就按新目标写。不要因一次措辞示例，把同一写法复制到所有页面。
+
+复查时并排读已确认的原意、上一版和读者实际看到的改稿。找出原来能回答、现在答不了的问题。重要判断如果只剩页脚一句，或只存在于讲者备注，对独立阅读稿也算损失。恢复时沿用新稿已经改好的事实和例子。用户只要求局部修改时，限于指定位置修复，必要时指出仍受范围限制的缺口。
+
+局部调整前，先看前后文在比较谁、哪两种方案或哪两个时间段。改完把新段落放回原位读。比如下页要比较甲乙两条生产线，开场增加“因地制宜”时，可以讲两条线的停机成本为什么不同。若改讲同一条线在淡旺季的差异，就换了比较对象，后页也失去了依据。优先用已有材料讲透新重点。用户明确换题时，按新要求处理受影响的内容。
 
 ## Pattern Expansion
 
