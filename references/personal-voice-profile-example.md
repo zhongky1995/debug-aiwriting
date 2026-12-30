@@ -55,4 +55,4 @@ Create `local/personal-voice-profile.md` when the user wants a persistent privat
   preferred correction:
 ```
 
-Update the hard-negative section when the user explicitly rejects a phrase or pattern. Apply the profile only when the request calls for that user's voice.
+Use [反馈修订](correction-propagation.md#required-procedure) to decide which preferences belong here. Apply the profile only when the request calls for that user's voice.

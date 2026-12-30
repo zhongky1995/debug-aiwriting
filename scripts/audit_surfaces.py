@@ -497,10 +497,28 @@ def metaphor_cluster(
 def prose_shape_warnings(surfaces: Iterable[Surface]) -> list[dict[str, object]]:
     """Locate prose-shape risks. These are review leads, never hard failures."""
 
-    bodies = prose_bodies(surfaces)
+    ordered = list(surfaces)
+    bodies = prose_bodies(ordered)
     warnings: list[dict[str, object]] = []
     if not bodies:
         return warnings
+
+    for heading, paragraph in zip(ordered, ordered[1:]):
+        if heading.kind not in {"heading", "title"} or paragraph.kind != "body":
+            continue
+        first = re.split(r"[。！？!?]", paragraph.text, maxsplit=1)[0]
+        if han_count(first) >= 4 and (
+            normalized_duplicate_key(first) == normalized_duplicate_key(heading.text)
+        ):
+            warnings.append(
+                {
+                    "category": "title_echo_review",
+                    "severity": "review",
+                    "pattern": "正文首句复述相邻标题",
+                    "locations": [heading.location, paragraph.location],
+                    "guidance": "检查标题和首句是否一起呈现。需要独立阅读或有意复沓时可以保留。",
+                }
+            )
 
     dense_de = [
         surface
