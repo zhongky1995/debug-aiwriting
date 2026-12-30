@@ -60,14 +60,16 @@ An agreed outline protects its claims, page roles and decisions as well as order
 
 Treat bare requests such as “优化口径、调整表达、去 AI 味” as `L2`. Do not enter `L3` or `L4` without authorization. If a language symptom comes from an upstream structure, evidence, character, or scene problem that is outside scope, repair what is allowed and state the limitation.
 
-Authorization follows the user's request and earlier decisions, not a required level label: “逻辑不完整，帮我补齐/重新组织” authorizes that repair; developing new content permits the needed L4 work within its bounds. At L2, clarify supported relationships, remove irrelevant editorial material, and consolidate redundant qualifications while preserving the agreed argument, order, and consequential conditions. Global review is allowed at every level.
+按委托和已确认的决定把握范围，无需用户指定级别。“逻辑不完整，帮我补齐/重新组织”允许修复相应逻辑，委托创作新内容允许在指定范围内开展 L4 工作。各级均可通读全文。L2 可理清原有关系、合并重复限定、移除无关的编辑说明。
+
+**只改表达。** 保留原有判断和指定原文。对照原稿核实人名、工具名、数量与单位、步骤和出处。尤其核对事件发生几次、谁答应何时做什么、来源支持哪句话。合句前看前一句的条件能否约束后一句。原稿没说两件事共用这个条件，就分开写，保留各自的主语。补全省略时也不能把惯常做法写成新增承诺。依据不足又无权改动时，保留原意，在稿外指出具体原句，向用户求证判断所需的依据。
 
 Task modes:
 
 - **Draft a reply**. Address the intended recipient and ground the explanation in the supplied facts.
 - **Rewrite**: deliver the revised text, then brief notes only when useful.
 - **Generation**: establish purpose, reader, stance, evidence, and format before drafting.
-- **Voice/reference alignment**: extract only the requested dimensions before rewriting.
+- **Voice/reference alignment**: use [口吻校准](references/rewrite-playbook.md#voice-matching-procedure) for personal samples and transcripts. Borrow only the requested dimensions.
 - **Audit only**: identify problems and revision moves; do not silently replace the draft.
 - **Creative ideation**: filter generic directions internally; show the raw pool only when requested.
 
@@ -101,7 +103,7 @@ Never improve item 7 by damaging items 1-6.
 ## Output Contract
 
 - For “改一下、优化口径、润色、给我一版、发客户”, provide the strongest clean version first. Keep editorial checklists, evidence labels, scope codes, and routine self-assessment out of the finished copy.
-- For review requests, lead with concrete findings and revision logic.
+- 审稿先讲具体问题和判断依据，定位到相关段落或原句。要求[逐句对照](references/rewrite-playbook.md#response-formats)时，按委托区分只诊断和改后对照。
 - For long artifacts, provide the revised artifact and a brief note on unreadable or excluded surfaces.
 - Add notes only when requested or when a specific unresolved issue changes how the user can use the draft. Do not append routine `【自检说明】`, capability disclaimers, or a list of facts the material did not provide. Explicitly requested or necessary disclosures belong where their reader needs them.
 - For ideation requests, provide selected directions and concise screening rationale; do not expose raw brainstorming by default.

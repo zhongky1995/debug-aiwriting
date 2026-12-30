@@ -4,11 +4,11 @@ Use this when feedback changes emphasis or the reader outcome, or whenever the u
 
 ## Required Procedure
 
-1. Record the feedback and its intended scope. Distinguish a factual correction, explicit wording prohibition, local example, broad preference, and change of purpose.
+1. 分清事实纠正、局部示例、用词禁令、场景偏好和目标变化。按用户说明的范围处理本句、本稿或同类文体。“这句不像我”先回到本段和本人样本核对。只有明确委托长期沿用时，才把适用场合、表达偏好和例外写入获授权的[本地口吻档案](personal-voice-profile-example.md)，不将个人反馈写成通用规则。
 2. Diagnose the failure and its level: material, argument/scene, emphasis, register, or wording. “Too long” may mean competing purposes; “stronger” may mean an unanswered question. State internally what to change and which established facts and functions to preserve.
 3. Inspect analogous wording and functions across required surfaces. A match is a review candidate, not automatic evidence of the same defect.
 4. Repair confirmed failures within scope and follow their dependencies. Preserve legitimate uses in other functions; do not make all paragraphs or characters obey one local preference.
-5. Keep explicit prohibitions active within their stated scope. Track diagnosed failures without converting every disliked example into a universal word ban. Later explicit user changes supersede earlier preferences.
+5. Keep explicit prohibitions active within their stated scope. Later explicit user changes supersede earlier preferences.
 6. Compare the complete candidate with the previous viable version under the current writing basis: improvement, loss, and whether the tradeoff is justified. Follow [Whole-Artifact Writing](whole-artifact-writing.md) when feedback alters emphasis or the organizing approach. Reject regressions while still applying mandatory factual corrections and explicit requirements.
 7. Read back the actual final artifact, including retained sentences, without using the repair list as the reading agenda. Verify both the reported defect and the overall reader outcome; phrase disappearance alone is insufficient. For awkward language, use the Natural Chinese Gate on the complete revised passages, not just matches to the rejected phrase.
 

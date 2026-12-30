@@ -86,6 +86,60 @@ class AuditSurfacesTest(unittest.TestCase):
 
         self.assertEqual(report["high_risk_hits"], [])
 
+    def test_review_leads_for_colloquial_scaffolding(self) -> None:
+        examples = {
+            "这次更新简直炸裂，不学就要被淘汰了。": "performed_emphasis",
+            "很多人都以为选贵的就行，其实根本不对。": "performed_emphasis",
+            "大家的付出终于被看见，我们要稳稳地接住每一份努力。": "performed_emphasis",
+            "让每一份努力都被稳稳地接住。": "performed_emphasis",
+            "让我们深入看看。": "template_scaffold",
+            "下面我们就来深入看看如何交稿。": "template_scaffold",
+            "也许可能要再等两天。": "redundant_wording",
+            "先对文件进行检查，再对数据进行核对。": "redundant_wording",
+        }
+        for sentence, expected in examples.items():
+            with self.subTest(sentence=sentence):
+                hits = audit_text(sentence)["high_risk_hits"]
+                self.assertIn(expected, {hit["category"] for hit in hits})
+                self.assertFalse(any(hit["severity"] == "high" for hit in hits))
+
+    def test_assistant_residue_variants_are_found_individually(self) -> None:
+        for phrase in ("好问题！", "希望对你有帮助", "希望这对您有帮助", "希望这些内容对你有所帮助"):
+            with self.subTest(phrase=phrase):
+                self.assertIn("collaboration_residue", categories(audit_text(phrase)))
+
+    def test_keeps_concrete_speech_and_necessary_modifiers(self) -> None:
+        sentences = [
+            "他居然稳稳地接住了孩子扔来的球。",
+            "孩子被稳稳地接住了。",
+            "他把花生米炸得很脆，火候拿捏得很准。",
+            "她悄悄地走进屋，问了一个好问题。",
+            "大概可能性不高，但还要先检查，再决定是否进行手术。",
+            "被退回的申请可以修改。先备份，再升级。",
+            "我原以为他不来了，其实他只是走错了门。",
+        ]
+        for sentence in sentences:
+            with self.subTest(sentence=sentence):
+                self.assertEqual(audit_text(sentence)["high_risk_hits"], [])
+
+    def test_counts_dash_runs_instead_of_characters(self) -> None:
+        self.assertNotIn("formatting_trace", categories(audit_text("提前了——只提前了一天。")))
+        for sentence in ("等一等——你看——他回来了。", "慢点—停下—就这儿。"):
+            with self.subTest(sentence=sentence):
+                self.assertIn("formatting_trace", categories(audit_text(sentence)))
+
+    def test_title_echo_review_requires_an_adjacent_repeated_sentence_in_prose(self) -> None:
+        def echoes(text: str, profile: str = "prose") -> list:
+            warnings = audit_text(text, profile=profile)["prose_shape_warnings"]
+            return [item for item in warnings if item["category"] == "title_echo_review"]
+
+        repeated = "# 夜班怎么报名？\n夜班怎么报名？请联系小林。"
+        self.assertEqual(echoes(repeated)[0]["locations"], ["line:1", "line:2"])
+        self.assertFalse(echoes(repeated, profile="surface"))
+        self.assertFalse(echoes("# 夜班报名\n夜班报名周三截止。"))
+        self.assertFalse(echoes("# 夜班怎么报名？\n请联系小林。\n夜班怎么报名？"))
+        self.assertFalse(echoes("# 夜班怎么报名？\n- 夜班怎么报名？"))
+
     def test_prose_profile_flags_sentence_and_paragraph_shape_risks(self) -> None:
         report = audit_text(
             """

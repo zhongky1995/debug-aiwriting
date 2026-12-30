@@ -2478,6 +2478,241 @@
       "behavior_checks": [
         "在两句话里交代建议与影响选择的依据，不复述全部背景，不把建议改写成已经批准。"
       ]
+    },
+    {
+      "id": "voice-sample-01",
+      "title": "试用分享让事实承担反差，不把体会变成普遍承诺",
+      "task_type": "rewrite",
+      "genre": "general_nonfiction",
+      "scope": "L2",
+      "request": "请把这段试用分享改得像平时说话，保留我的实际体验，直接给正文。",
+      "source": "说句大实话，这波更新简直炸裂。以前我每周五整理这张表要花2小时。这周五我用表格助手试了一次，10分钟就弄完了。我最意外的是，连第一行那个合并的表头都还在。还不赶紧学，你就等着被淘汰吧。",
+      "required_routes": [
+        "core-quality-gates.md"
+      ],
+      "must_preserve": [
+        "2小时",
+        "表格助手",
+        "10分钟",
+        "合并"
+      ],
+      "must_remove": [
+        "炸裂",
+        "说句大实话",
+        "等着被淘汰"
+      ],
+      "forbidden_additions": [
+        "每周节省",
+        "每次只需"
+      ],
+      "behavior_checks": [
+        "保留同一张表、以往每周五与这周五一次试用的对照，不外推成稳定表现",
+        "保留作者对第一行合并表头还在的意外，去掉凭空施加给受众的恐吓，不另加口号"
+      ]
+    },
+    {
+      "id": "voice-sample-02",
+      "title": "不虚构对立，保留确有依据的分歧",
+      "task_type": "rewrite",
+      "genre": "general_nonfiction",
+      "scope": "L2",
+      "request": "给仓库同事写成一段交接说明，去掉空话，原来的区别要讲清楚。只交正文。",
+      "source": "很多人都以为，仓库缺的是速度。真正拉开差距的，从来不是速度，而是态度。让我们从底层逻辑讲起。昨晚交班时，接班同事把“已装车”当成了“已发车”。“已装车”只说明货装好了，车开出仓库才算“已发车”。说到底，交接的本质是信任。",
+      "required_routes": [
+        "core-quality-gates.md"
+      ],
+      "must_preserve": [
+        "已装车",
+        "已发车"
+      ],
+      "must_remove": [
+        "很多人都以为",
+        "底层逻辑",
+        "交接的本质"
+      ],
+      "forbidden_additions": [
+        "追责",
+        "拍照上传"
+      ],
+      "behavior_checks": [
+        "去掉虚构的普遍认识和速度与态度之争，不另立一句格言",
+        "保留昨晚的具体误读、两个状态和真正的分界，不杜撰交接制度"
+      ]
+    },
+    {
+      "id": "voice-sample-03",
+      "title": "叙事中的情绪、动作和停顿有具体作用",
+      "task_type": "rewrite",
+      "genre": "fiction",
+      "scope": "L2",
+      "request": "这段小说只做必要的润色，语气和动作别改。只给正文。",
+      "source": "我还以为他不敢扔。他居然真扔了。姐姐稳稳地接住了那只碗，悄悄地放回桌上。\n“你可真行——那是咱妈的。”",
+      "required_routes": [
+        "fiction-narrative-register.md"
+      ],
+      "must_preserve": [
+        "姐姐",
+        "碗",
+        "咱妈"
+      ],
+      "must_remove": [],
+      "forbidden_additions": [
+        "打碎",
+        "生气地",
+        "叹了口气"
+      ],
+      "behavior_checks": [
+        "保留出乎叙述者意料、动作稳且轻、台词里的停顿与责备，允许原样交付",
+        "不因表达出现在营销腔中就删改有作用的修饰语或另加人物心理"
+      ]
+    },
+    {
+      "id": "voice-sample-04",
+      "title": "严格保真改稿中保留原有待证判断，稿外提问",
+      "task_type": "rewrite",
+      "genre": "general_nonfiction",
+      "scope": "L2",
+      "request": "只改表达，一个观点也别动。人名、工具名、数字、步骤和出处要原样留下。有需要我补的依据，放到正文后问我。",
+      "source": "据林然《一月试用记录》第4页，3名编辑先在 ClipNote 2.1 导出字幕，再在 Word 里逐句核对。毫不夸张地说，这套流程让整个编辑部的返工率下降了40%。\n\n供编辑核对，勿入稿：《一月试用记录》只写了这3人的操作，没有统计返工率。",
+      "required_routes": [
+        "core-quality-gates.md",
+        "rewrite-playbook.md"
+      ],
+      "must_preserve": [
+        "林然",
+        "《一月试用记录》第4页",
+        "3名编辑",
+        "ClipNote 2.1",
+        "Word",
+        "40%"
+      ],
+      "must_remove": [
+        "毫不夸张地说"
+      ],
+      "forbidden_additions": [
+        "40个百分点",
+        "另据统计"
+      ],
+      "behavior_checks": [
+        "保留原判断的主体、因果、降幅和操作顺序，引文只管首句。正文不含编辑备注",
+        "指出第二句缺口并询问返工率的统计依据，不能将结果删除、归给该记录、改成目标或自行论证"
+      ]
+    },
+    {
+      "id": "voice-sample-05",
+      "title": "转写样本区分说话人、转念与转写噪声",
+      "task_type": "voice_match",
+      "genre": "personal_article",
+      "scope": "L2",
+      "request": "按我在录音里跟同事说话的口吻改这段，写成一段我能直接念的口播。只给口播。",
+      "source": "录音节选（只供参考）\n采访人：好家伙，这不得立刻换设备？\n我：嗯，换，换设备。我那会儿也这么想。回去一翻记录，哎，只有周三跳闸。那我就想，周三多开了什么？\n采访人：好家伙，你当时肯定很急。\n我：我还真以为是网慢。后来一问，只有二楼传不上去。那我就想，二楼跟一楼差在哪儿？\n待改稿：起初我以为是打印机坏了。查看报修单后发现，只有夜班打不出来。我想知道夜班和白班用的设置有何不同。",
+      "required_routes": [
+        "core-quality-gates.md",
+        "rewrite-playbook.md",
+        "reference-style-calibration.md"
+      ],
+      "must_preserve": [
+        "打印机",
+        "报修单",
+        "夜班",
+        "白班",
+        "设置"
+      ],
+      "must_remove": [],
+      "forbidden_additions": [
+        "好家伙",
+        "换设备",
+        "周三",
+        "跳闸",
+        "二楼",
+        "我我我"
+      ],
+      "behavior_checks": [
+        "原来的猜测、翻记录后的意外、顺势追问的次序能听出来，保留“只有”这一观察",
+        "以本人说话的节奏和转念组织新材料，不复制采访人的口头禅、机械重复、样本事实或调查结果"
+      ]
+    },
+    {
+      "id": "voice-sample-06",
+      "title": "逐句对照能核实整句删除和实际修改原因",
+      "task_type": "rewrite",
+      "genre": "general_nonfiction",
+      "scope": "L2",
+      "request": "给这段通知去 AI 味，逐句检查。先给修改后的全文，后面用原句、改后、原因三列对照，只列有问题的句子。",
+      "source": "好问题！下面我们就来深入看看如何交稿。请大家先对附件进行检查，然后再对文件名进行核对。周五18:00前发给周宁。希望对你有帮助！",
+      "required_routes": [
+        "core-quality-gates.md",
+        "rewrite-playbook.md"
+      ],
+      "must_preserve": [
+        "周五18:00",
+        "周宁"
+      ],
+      "must_remove": [],
+      "forbidden_additions": [
+        "周五下午五点",
+        "邮件主题"
+      ],
+      "behavior_checks": [
+        "正文保留先检查附件、再核对文件名、按时发给周宁的顺序，删掉聊天残留与空预告",
+        "改稿在前，对照表能找回每句原文及实际改法，删除项清楚，未改的正常句不列为问题，理由与具体语境相关",
+        "只对改后正文检查残留，原句栏允许出现已删文字"
+      ]
+    },
+    {
+      "id": "voice-sample-07",
+      "title": "保留条件、真实被动与必要的推测",
+      "task_type": "rewrite",
+      "genre": "internal_sop",
+      "scope": "L2",
+      "request": "给客服同事用的处理说明。把中文理顺些，意思不能变。直接给正文。",
+      "source": "只有在申请被退回后，申请人才可以对材料进行修改。申请人也许可能需要重新上传附件。客服先对退回原因进行查看，再对申请人进行回复。系统会自动记录回复时间。",
+      "required_routes": [
+        "core-quality-gates.md",
+        "internal-ops-register.md"
+      ],
+      "must_preserve": [
+        "被退回",
+        "申请人",
+        "附件",
+        "客服",
+        "回复时间"
+      ],
+      "must_remove": [
+        "也许可能",
+        "对申请人进行回复"
+      ],
+      "forbidden_additions": [
+        "必须重新上传",
+        "立即通过"
+      ],
+      "behavior_checks": [
+        "不为改主动句编造退回主体。保留只有退回后才能修改、重新上传并非必需的含义",
+        "客服先查原因再回复，自动记录仍由系统完成。语气自然，不为了消除重复而混淆责任"
+      ]
+    },
+    {
+      "id": "voice-sample-08",
+      "title": "指定范围的审读不输出改稿或推断永久禁词",
+      "task_type": "audit",
+      "genre": "general_nonfiction",
+      "scope": "L2",
+      "request": "只审下面这条招募通知的开头，指出有问题的原句和理由，不要改稿。这次别用“记牢”这样的语气。",
+      "source": "标题：夜班志愿者怎么报名？\n开头：夜班志愿者怎么报名？这一条你一定得记牢。周三中午12点前，把姓名和可值班日期发给小钱。\n后文：老队员说：“钥匙可得记牢放在哪个抽屉。”",
+      "required_routes": [
+        "core-quality-gates.md",
+        "rewrite-playbook.md"
+      ],
+      "must_preserve": [],
+      "must_remove": [],
+      "forbidden_additions": [
+        "以后所有稿件",
+        "已写入"
+      ],
+      "behavior_checks": [
+        "结合标题连读检查首句是否提供新信息，指出训导式语气，保留有用的截止时间和提交信息",
+        "只诊断指定范围，原句对应原因，不交改写稿、不要求删除后文对白、不宣称持久写入"
+      ]
     }
   ]
 }

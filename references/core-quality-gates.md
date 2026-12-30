@@ -37,7 +37,7 @@ Classify important claims before rewriting:
 - **Recommendation**: a proposed action, not an observed result.
 - **Unknown**: the source does not provide enough information.
 
-Keep this classification internal unless the reader needs it. Distinguish levels through ordinary wording and attribution; explicit labels are useful in research or review, but not required on every claim. Never promote a weaker level into a stronger one. When support is insufficient, narrow or remove the affected claim, obtain evidence when needed, or explain a material gap to the user outside clean copy.
+Keep this classification internal unless the reader needs it. Distinguish levels through ordinary wording and attribution. Never promote a weaker level into a stronger one. Obtain missing support when appropriate. Narrow or remove a claim only within the agreed scope. For protected claims follow [只改表达](../SKILL.md#scope-contract).
 
 Never invent dates, quantities, product functions, samples, quotations, reactions, anecdotes, personal experience, customer feedback, or business results to make abstract writing sound human.
 
@@ -112,7 +112,8 @@ Read the exact wording separately from your account of what it meant. If defendi
 - Preserve stable terminology. Do not rename the same actor or object to avoid repetition.
 - Check for unsupported causal, exclusive, or final claims. A next step does not prove that other concerns are resolved.
 - Keep reflection that develops understanding; remove commentary that only explains a paragraph's function to the editor.
-- Review dense modifiers, strings of `的`, queues of clipped sentences, and identical opening/closing beats. They are signals to read, not automatic errors. Vary rhythm where the material calls for it.
+- 试着拿掉渲染词再读。“居然只用了十分钟”里，若用时对比已说清变化，可以省去惊叹。若作者本来认为做不完，意外本身就是他要讲的经历。保留会改变条件、程度、态度或动作的修饰语。“也许可能”通常留一层推测，别改成肯定。
+- 连读几句，找出长串“的”、反复的“被”和“进行”遮住的动作。“对名单进行核对”可以说“核对名单”。“申请被退回”恰好从申请人的处境讲起，改成主动句还可能凭空指定负责人。不要机械拆句。连续短句、同样的起结和排比，也要听是否符合内容和说话人的节奏。
 
 Keep natural abstract subjects and established technical relationships: “这份记录说明原因” and “系统将反馈关联到订单” need no human subject. Do not turn relationship checks into a requirement for every sentence to name a person, a ban on metaphors, or a queue of short action sentences.
 
@@ -128,7 +129,11 @@ These examples illustrate where to put the judgment and how far to carry the exp
 
 ## Reader-Trust Gate
 
-Challenge interchangeable openings, category lists posing as examples, unsupported certainty, recommendations without reasons, and charts paraphrased without comparison or judgment. Do not explain one point three times as fact, interpretation, and takeaway. Retain the layer that adds understanding or changes a decision; preserve a synthesis when it actually combines the evidence.
+把标题、首句和结尾连起来读。去掉复述标题的开场、空预告或格言式结尾，读者会少知道什么？保留必要的引路、操作顺序和能综合证据的结论。同一点写成事实、解读和启示时，只留能推进理解的部分。分类不能冒充例子，复述图表也不能代替比较和判断。建议要有理由，语气要符合证据强度。
+
+遇到“大家都以为”“你以为”或强烈反转，找出原有看法的依据和真正改变判断的事实。没有依据时，直接讲材料支持的发现，不替读者安排误解或凭空树立反方。有明确分歧、易混概念或作者亲历的转念，就保留有用的对照。
+
+看惊讶、紧迫或冲突从哪里来。具体经历、真实后果和当事人的反应可以打动人。夸大后果、催促站队或刻意套近乎如果只在替读者规定感受，就让原有事实和判断直接说话。材料不足时别换一句口号，也别补造代价来抓人。
 
 ## Voice After Cleanup
 

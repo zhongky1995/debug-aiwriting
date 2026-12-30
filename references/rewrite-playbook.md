@@ -6,7 +6,7 @@ For generation, structural rewriting, dense short copy, or repeated revision dri
 
 ## Pass 0: Lock Scope And Register
 
-Use the scope and authorization rules in `SKILL.md`. A bare "优化口径/调整表达/去 AI 味" request preserves facts, section order, page roles, and strategy. Clarify a supported implicit relationship within that scope; a missing fact or broken argument is a diagnosis, not permission to invent content or rebuild the piece. Requests to develop reasoning, reorganize, or generate content authorize the corresponding work without an L1-L4 label.
+Use the [scope contract](../SKILL.md#scope-contract) to distinguish editing, developing an argument and adding material. Keep editorial notes, reference samples and the draft separate. A source that supports one sentence need not support the next.
 
 Choose the register before editing sentences. When a reference is present, first decide whether the user wants its logic, structure, register, rhythm, wording, or visual organization.
 
@@ -20,8 +20,8 @@ For nonfiction:
 2. List the reader, occasion, and desired action.
 3. Build a private material ledger: facts, actions, numbers, examples, contrasts, conditions, failures, costs, and results that the source actually supports.
 4. Match the planned length and section count to that ledger. Research, ask, narrow, or shorten when the material cannot carry the requested expansion.
-5. Keep source facts fixed. An essential missing fact may need a question or a draft placeholder; otherwise narrow or omit the affected claim. Do not turn every unprovided fact into a public warning.
-6. Cut claims and paragraphs that do not change reader understanding or action.
+5. Use the [evidence gate](core-quality-gates.md#evidence-gate) for missing support. Reserve placeholders for essential facts in working drafts.
+6. Within scope, cut repetition that does not change reader understanding or action.
 7. Add specificity only when it is grounded in the prompt, files, examples, or user-provided context.
 8. Before line editing, apply the [Adjacent-Passage Continuity Gate](core-quality-gates.md#adjacent-passage-continuity-gate). Check why each paragraph leads to the next, not only whether both contain useful information. Repair missing premises within scope; do not turn this internal review into an outline in the final prose.
 
@@ -108,19 +108,9 @@ Choose the register before editing sentences.
 
 ## Pass 3: Line Edit
 
-- Remove empty scaffolding transitions only when the relationship remains clear. Retain useful connectors and explanations; do not replace them with abrupt topic movement. For empty formulas:
-  - "首先" -> start the claim directly.
-  - "值得注意的是" -> state what changed or why it matters.
-  - "总的来说" -> delete the repeated wrap-up, or keep a supported synthesis if the reader needs it; do not manufacture a practical implication.
-- Rebuild an abstract phrase when it obscures what is meant, leaves a needed relationship unclear, or creates an unnatural pairing. Express the supported object, relationship, or action more clearly. Keep natural abstract subjects, professional terms, and technical relationships whose meaning already works in context; they do not require a named person or a short action sentence.
-- Break perfectly balanced sentences when they feel manufactured.
-- Keep some asymmetry: one short sentence can carry emphasis better than another polished clause.
-- Match certainty to support. Remove both exaggerated certainty and redundant hedging; keep the specific condition that changes the claim. Use [Proportionate Qualification](core-quality-gates.md#proportionate-qualification).
-- In proposals, turn "we can provide X" into "X changes this client-side link in this way" when the source supports it.
-- Let the actor or action arrive before long conditions when the current sentence makes the reader wait too long for its main clause.
-- Check clause handoffs: the next sentence should clearly continue from the person, object, action, result, or question just introduced. After shortening, recheck paragraph boundaries for lost conditions, purposes, or reasoning.
-- Review long sentences with dense `的`, repeated paragraph openers, queues of short one-sentence paragraphs, and identical closing beats. Vary only where the material and genre call for it.
-- Read scripts, speeches, dialogue, and conversational prose aloud. A sentence that is clear on paper but difficult to say still needs revision.
+- 说明性正文按[自然中文](core-quality-gates.md#natural-chinese-gate)和[读者信任](core-quality-gates.md#reader-trust-gate)检查句子。删去一句铺垫或一层修饰后，连读前后句，确认话题、视角、条件和判断力度仍接得上。保留必要的承接和教学解释。
+- 遇到几句长短相同、四字词排成一串，试着逐项说清它们各自增加了什么。确有并列关系就保留。对客提案有材料支持时，讲清服务会改变客户的哪个环节。
+- 口播、演讲、对白和口语稿要念一遍。听听停顿是否自然，拿掉刻意的亲昵和强调后，能否听出这个人本来的语气。叙事中保留有意的重复、省略和停顿。
 
 ## Detail Function Gate
 
@@ -150,59 +140,15 @@ Do not rely on banned-word scanning. A sentence can pass the blacklist and still
 
 ## Voice Matching Procedure
 
-When the user provides writing samples:
+按[参考稿校准](reference-style-calibration.md)选择这次要学的表达特点。当前样本与场合优先于旧档案。整稿改写时，可就有代表性的原段记下观察、位置和反例，供本次比对。不要从少量样本推断永久禁忌。
 
-1. Identify only traits supported by the available passages; do not fill a trait quota. Follow `reference-style-calibration.md` for passage-level evidence.
-2. Separate content preferences, personal experience, and style. A reference author's assertion is not automatically a fact or a rule for this writer.
-3. Ground negative constraints in the samples and the user's explicit corrections. Limited samples do not establish what the author never does.
-4. For a substantial rewrite, keep a compact profile with passage locations and relevant exceptions; avoid replacing the task with a style-analysis report.
-5. Check the actual draft against those passages and the user's feedback. Short sentences, first person, or early conclusions alone do not demonstrate a voice match.
+读录音转写时，先分清本人、提问者和转述对象。观察本人从哪里讲起，何时举例、追问、改口或下判断，哪些词在这些时刻自然出现。比如讲到一半说“等一下，我把两件事弄混了”，这次改口可能正是听众理解他为何改变看法的关键。整理成口播时可以略去无意重复的音节和转写噪声，逐字稿依委托保留原话。
 
-Template:
-
-```text
-Style profile:
-- stance:
-- sentence rhythm:
-- paragraph rhythm:
-- common transitions:
-- preferred evidence:
-- words/patterns to avoid:
-- formatting:
-```
+在原稿允许的顺序内，用本稿事实试着说一遍。对照样本听它怎样转念、怎样收住。别搬用样本经历或采访人的口头禅，也不要把每一段都套成同一种起手式。
 
 ## Response Formats
 
-Follow the output policy in `SKILL.md`: clean final requests should return the revised copy first and avoid exposing process. Use the formats below only when the user asks for review, diagnosis, comparison, or editing rationale.
+按 [Output Contract](../SKILL.md#output-contract) 交付。普通润色直接给成稿。用户要主要调整或长文写作依据时，简要说明影响读者理解的选择。
 
-For rewrite review requests:
-
-```text
-改写稿：
-[revised text]
-
-主要调整：
-- [specific change]
-- [specific change]
-```
-
-For audit requests:
-
-```text
-主要问题：
-- [issue + example]
-- [issue + example]
-
-修改方向：
-- [actionable direction]
-```
-
-For long-form generation review:
-
-```text
-写作判断：
-[audience, stance, structure]
-
-正文：
-[draft]
-```
+- **只审不改**时，按指定范围指出原句、问题和理由。需要修改方向时再给建议。
+- **改稿并逐句对照**时，先交完整改稿，再按原文顺序列「原句 | 改后 | 原因」。检查每句，默认只列确有问题的句子。原句照录，改后栏与正文一致，整句删除标明“删除”，拆合句要看得出对应关系。用户给了编号就对应原条款，并说明在这里造成什么问题。复查成稿时把引用原文的对照表放在一边。
