@@ -18,7 +18,7 @@ Use the parts needed for this decision; they are not five compulsory sections. A
 
 ## Register Rules
 
-- Use concise professional Chinese with a high ratio of judgment to explanation.
+- For a decision on familiar options, compress shared background and emphasize what changes the choice. When readers need to evaluate how a view was formed, follow [Explanation and Argument](whole-artifact-writing.md#explanation-and-argument). A senior title alone tells you little about what the reader already knows.
 - Make fact, interpretation, forecast, and recommendation distinguishable through wording and context. Explicit labels are optional unless the format requires them.
 - Use headings that state the finding or decision, not generic categories such as "背景分析" or "价值意义."
 - Keep numbers comparable: period, denominator, scope, and baseline must not drift.

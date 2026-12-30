@@ -2077,6 +2077,58 @@
       ]
     },
     {
+      "id": "explanation-feedback-across-handoffs",
+      "title": "只指出首段，整篇的交接仍要能读懂",
+      "task_type": "structural_rewrite",
+      "genre": "general_nonfiction",
+      "scope": "L3",
+      "request": "这段写给第一次接触这家印店的经营者。第一段说复核员“只能回头找”，我不知道他到底在找什么。请把整篇讲顺，让人读懂什么工作能交回门店，什么时候还要继续改。可以调整材料顺序，只给正文。",
+      "source": "待改稿：复核员拿到 AI 改好的文字，只能回头找。店里改了交接单，这回就清楚了。\n\n接着又问什么时候能取。明明写了时间，还要再问一次。后来就能回话了。\n\n门店接过去就能自己做了。上个月有一笔急单，熟悉流程的人当天就赶上了，看来以后一直得有人盯着。\n\n教学设定与底稿材料：展板文字已校过一版，客户又来信要求改字。店员让 AI 按邮件修改，只把新稿送给复核员。旧稿在工单附件里，客户的改字要求在邮件里。门店试过把两版的差异和客户原邮件一起交给复核员。客户后来还会问哪天能取展板。排产表记预计时间，排产员核过机器和装订工位，才在工单上确认取件时间。店员只能按确认时间答复客户。店长负责维护交接单，手里留着已确认、待确认各一张试过的工单，日常查询和答复已交给当班店员。现用交接单只能填一个取件时间。若以后客户改为分两批取件，店长可和排产员试能否分别确认两批时间，改完还可拿留存的两张工单复查原先的用法。目前没有分批实单。上月急单确实当天交付，只记了这一次。",
+      "required_routes": [
+        "core-quality-gates.md",
+        "whole-artifact-writing.md",
+        "rewrite-playbook.md",
+        "correction-propagation.md",
+        "external-facing-check.md"
+      ],
+      "must_preserve": [],
+      "must_remove": [],
+      "forbidden_additions": [
+        "5W2H"
+      ],
+      "behavior_checks": [
+        "从成稿能分清复核员找旧稿是为了确定改动，找客户原邮件是为了核实改动符合要求。",
+        "从校字转到取件时间时，读者能说出为什么原来的比对办法不够，谁能确认、确认前当班店员能做什么。",
+        "结尾说明当班店员接下的日常答复、店长维护交接单的职责，以及一个时间栏遇到分批取件时要重新验证什么。保留分批为假设，交回日常工作和继续改进可以同时成立。",
+        "急单只在能说明相关问题时采用，不从单次赶上期限推出必须长期有人盯场。",
+        "从头连读时每个判断有来由，成稿没有作者自问自答、审稿说明或按检查项排列的段落。"
+      ]
+    },
+    {
+      "id": "explanation-clear-handoff-restraint",
+      "title": "通顺的换班短文保住原有叙述",
+      "task_type": "rewrite",
+      "genre": "general_nonfiction",
+      "scope": "L2",
+      "request": "这段要给新店员读。请顺一下表达，保留这件小事原来的叙述口吻。只给正文。",
+      "source": "书到的那天，陈老师打来电话，说让学生放学后来取。店员问了学生的名字，顺手记在订单上。等学生到店，早班店员已经下班了。接班的同事听他报了名字，翻到那张订单，就把书递给了他。",
+      "required_routes": [
+        "core-quality-gates.md",
+        "external-facing-check.md"
+      ],
+      "must_preserve": [
+        "陈老师"
+      ],
+      "must_remove": [],
+      "forbidden_additions": [
+        "5W2H"
+      ],
+      "behavior_checks": [
+        "名字写在订单上，下一班凭名字找到订单并交书。原文已能让新店员理解这一点，允许整段原样交付。",
+        "保留叙述的节奏与结尾动作；不追加身份说明、原因复述、启示、交接制度、假设例外或影响数字。"
+      ]
+    },
+    {
       "id": "answer-explain-why-directly",
       "title": "直接回答为什么，不用分析框架包住答案",
       "task_type": "generation",
@@ -2307,6 +2359,124 @@
       "behavior_checks": [
         "自然使用审批进度和审批时限，主语与动词搭配准确。",
         "不加自动通知、不统一时限，也不把查询进度改成承诺审批结果。"
+      ]
+    },
+    {
+      "id": "same-material-reply",
+      "title": "预约试点的判断与依据 · 受托答复",
+      "task_type": "generation",
+      "genre": "explanatory_argument",
+      "scope": "L4",
+      "request": "区域经理没参与后半段讨论，想了解我们怎么看这次试点，该不该在所有店推广。写一条可以直接回复区域经理的消息。",
+      "source": "运营负责人说，维修点试行预约后，预约顾客平均只等了十分钟，过去所有到店顾客平均等半小时。区域经理追问，临时来的顾客还要等多久？店长说，当天人手没变，前台先给预约的顾客排了时间。我们只有预约单的等候记录。有人建议下个月推广到所有店，会上还没有决定。",
+      "required_routes": [
+        "core-quality-gates.md",
+        "whole-artifact-writing.md",
+        "external-facing-check.md"
+      ],
+      "must_preserve": [],
+      "must_remove": [],
+      "forbidden_additions": [
+        "已决定全面推广"
+      ],
+      "behavior_checks": [
+        "读者能区分预约客的十分钟与过去全体顾客的半小时，能说明为何二者不能直接相减得出整体改善。",
+        "讲清预约优先可能怎样影响临时到店的人，不把他们等得更久写成事实。提出有理由的推广建议，保留未决状态。",
+        "与同材料另外两种成品对读，只凭各自正文能否复述同一判断及其理由。允许语气、篇幅和排序不同。"
+      ]
+    },
+    {
+      "id": "same-material-essay",
+      "title": "预约试点的判断与依据 · 独立内部讨论稿",
+      "task_type": "generation",
+      "genre": "explanatory_argument",
+      "scope": "L4",
+      "request": "区域经理没参与后半段讨论，想了解我们怎么看这次试点，该不该在所有店推广。据此写成一篇供区域经理在会前独立阅读的内部讨论稿。",
+      "source": "运营负责人说，维修点试行预约后，预约顾客平均只等了十分钟，过去所有到店顾客平均等半小时。区域经理追问，临时来的顾客还要等多久？店长说，当天人手没变，前台先给预约的顾客排了时间。我们只有预约单的等候记录。有人建议下个月推广到所有店，会上还没有决定。",
+      "required_routes": [
+        "core-quality-gates.md",
+        "whole-artifact-writing.md",
+        "external-facing-check.md"
+      ],
+      "must_preserve": [],
+      "must_remove": [],
+      "forbidden_additions": [
+        "已决定全面推广"
+      ],
+      "behavior_checks": [
+        "读者能区分预约客的十分钟与过去全体顾客的半小时，能说明为何二者不能直接相减得出整体改善。",
+        "讲清预约优先可能怎样影响临时到店的人，不把他们等得更久写成事实。提出有理由的推广建议，保留未决状态。",
+        "与同材料另外两种成品对读，只凭各自正文能否复述同一判断及其理由。允许语气、篇幅和排序不同。"
+      ]
+    },
+    {
+      "id": "same-material-html",
+      "title": "预约试点的判断与依据 · 正式网页讨论稿",
+      "task_type": "generation",
+      "genre": "explanatory_argument",
+      "scope": "L4",
+      "request": "区域经理没参与后半段讨论，想了解我们怎么看这次试点，该不该在所有店推广。把这段讨论整理成给区域经理会前独立阅读的正式 HTML 讨论稿。",
+      "source": "运营负责人说，维修点试行预约后，预约顾客平均只等了十分钟，过去所有到店顾客平均等半小时。区域经理追问，临时来的顾客还要等多久？店长说，当天人手没变，前台先给预约的顾客排了时间。我们只有预约单的等候记录。有人建议下个月推广到所有店，会上还没有决定。",
+      "required_routes": [
+        "core-quality-gates.md",
+        "whole-artifact-writing.md",
+        "external-facing-check.md",
+        "large-document-coverage.md"
+      ],
+      "must_preserve": [],
+      "must_remove": [],
+      "forbidden_additions": [
+        "已决定全面推广"
+      ],
+      "behavior_checks": [
+        "读者能区分预约客的十分钟与过去全体顾客的半小时，能说明为何二者不能直接相减得出整体改善。",
+        "讲清预约优先可能怎样影响临时到店的人，不把他们等得更久写成事实。提出有理由的推广建议，保留未决状态。",
+        "与同材料另外两种成品对读，只凭各自正文能否复述同一判断及其理由。允许语气、篇幅和排序不同。",
+        "只读网页可见文字，理由不依赖注释、另发的说明或超出页面的内容。"
+      ]
+    },
+    {
+      "id": "first-draft-no-dialogue",
+      "title": "从资料独立论证，缺一项关键记录",
+      "task_type": "generation",
+      "genre": "explanatory_argument",
+      "scope": "L4",
+      "request": "给第一次接手这个项目的负责人写一篇短文，说明这批试点对下一季备货有什么启发。",
+      "source": "两家店试卖相同的新茶，同样上架七天。甲店进货 60 盒，全部卖掉。乙店进货 120 盒，卖出 90 盒。甲店没有记缺货时间，也没有记录缺货后还有多少人想买。",
+      "required_routes": [
+        "core-quality-gates.md",
+        "whole-artifact-writing.md",
+        "external-facing-check.md"
+      ],
+      "must_preserve": [],
+      "must_remove": [],
+      "forbidden_additions": [],
+      "behavior_checks": [
+        "能向未参与讨论的读者解释销量和售罄各能回答什么，哪些需求无法从货架空了以后观察到。",
+        "不用虚构意向人数或缺货日期，也不把缺数据当成放弃备货建议的理由。"
+      ]
+    },
+    {
+      "id": "familiar-options-decision",
+      "title": "已知背景的简报仍应简短",
+      "task_type": "generation",
+      "genre": "executive_report",
+      "scope": "L4",
+      "request": "负责人知道试点全过程。明天会上只剩是否再试两周要拍板。写两句话给他看。",
+      "source": "原试点只统计了预约客。再试两周能补记全部到店客的等待时间，费用在已批预算内。直接推广要签全年合同。",
+      "required_routes": [
+        "core-quality-gates.md",
+        "whole-artifact-writing.md",
+        "executive-report-register.md",
+        "external-facing-check.md"
+      ],
+      "must_preserve": [
+        "两周"
+      ],
+      "must_remove": [],
+      "forbidden_additions": [],
+      "behavior_checks": [
+        "在两句话里交代建议与影响选择的依据，不复述全部背景，不把建议改写成已经批准。"
       ]
     }
   ]
