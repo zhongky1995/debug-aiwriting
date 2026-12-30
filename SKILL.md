@@ -1,9 +1,11 @@
 ---
 name: debug-aiwriting
-description: 写出自然、可直接使用的中文回答和成稿，诊断或改写模板化表达、内容空洞、逻辑跳步、免责声明腔和修改跑偏。为提案、汇报和演示稿提炼有依据的判断，梳理信息主次与跨页逻辑。适用于中文解释、文案、文章、报告、方案、讲稿与叙事写作。保留事实、表达者的声音和用户约定的修改范围。
+description: 撰写、整理、润色或审阅交给读者的中文成稿，包括从讨论整理成文、独立论证、文案、提案、汇报、讲稿、叙事和去 AI 味。HTML、PDF、PPT 等交付物需新写或实质改写中文正文时，在动笔前使用。普通问答、产品或技术讨论、开发、进度更新、纯排版与格式转换不自动触发。
 ---
 
 # Debug AI Writing
+
+只处理任务中的中文写作、改稿或审读部分。交付形式由相应工具处理。局部改字、改句时只核对原意、事实、语气和相邻上下文，直接给修改结果。下文的文体参考按实际写作难点选读。若只需演示稿关键页的试读方法，直接用对应参考，不接管制作。
 
 ## Core Principle
 
@@ -13,24 +15,27 @@ Use the strongest claim the material supports. Reasoning can add understanding w
 
 Preserve the intended genre and voice. Professional prose may remain professional; fiction may work through viewpoint and ambiguity. Clear meaning does not require colloquial language, a human subject in every sentence, or a ban on abstraction. Keep useful existing writing.
 
-## Write the answer or the draft the reader needs
+## 写给实际读者
 
-- **回答问题。** 直接给当前材料支持的判断，讲清楚为什么。需要例子时，用一个例子把关键关系讲透。小标题、列表和总结只在帮助读者查找、比较或行动时使用。后一句若只是在解释前一句已经说清的意思，就删掉。
+- **独立解释或共同推演。** 读者要理解一个判断是怎么来的，即使写给管理层，也按[解释与论证](references/whole-artifact-writing.md#explanation-and-argument)起草。直接回答读者最有理由追问的地方。已有对话中讲清楚的段落可以用作底稿。没有对话时，作者自己提出并解答这些疑问。
+- **受托撰写答复稿。** 直接给当前材料支持的判断，讲清楚为什么。需要例子时，用一个例子把关键关系讲透。小标题、列表和总结只在帮助读者查找、比较或行动时使用。后一句若只是在解释前一句已经说清的意思，就删掉。
 - **交付成稿。** 用户要一版可用的文案、讲稿或说明时，从第一句就对真正的读者说话。讲稿要能开口念，通知要能直接发，方案要让对方知道接下来会发生什么。用户给出的自然表达、具体场景和有力判断，合适就原样留下。把它们编进成稿时，保住人物、动作和结果，让读者能想到自己什么时候会遇到、会怎么用。
 - **交付前只读成稿。** 把笔记、大纲和审稿意见放在一边，从读者手上拿到的第一句开始读。凡是还需要用户代为改成读者口吻、把抽象分类还原成具体做法，或从说明里挑出能发的一段，就在交付前把那段写完。把必要条件写在会影响读者预期的位置。参见 [Reader-ready examples](references/core-quality-gates.md#reader-ready-examples)。
 
 ## 写作与审读
 
-按下方路由读完当前任务需要的规则，再做相应工作。一次局部纠错只检查必要上下文。以下是编辑判断，留在工作过程中。
+整稿写作或实质性改写按下方路由选读必要规则。以下是编辑判断，留在工作过程中。
 
 1. **确定谁读、读完要解决什么。** 分清委托人、读者与文中人物。先识别已有材料中最值得保留的判断、声音、事实和条件，再决定修改范围。对客提案从大纲转成页面时也要做这一步。
-2. **先做判断，再安排信息。** 解释、报告和方案要让读者看出结论凭什么成立、对选择有何影响。只剩操作过程时，回到原材料找它所支持的判断。只剩抽象主张时，找能解释机制的事实、对照或例子。材料不足就缩小结论。故事、对白按相应文体处理。
+2. **先做判断，再安排信息。** 解释、报告和方案要让读者看出结论凭什么成立、对选择有何影响。只剩操作过程时，回到原材料找它所支持的判断。只剩抽象主张时，找能解释机制的事实、对照或例子。分清缺推理和缺事实。授权范围内能推导的关系由作者讲清，缺关键事实时按[材料充分性](references/core-quality-gates.md#material-sufficiency-gate)处理。故事、对白按相应文体处理。
 3. **按真实阅读顺序写。** 检查相邻段落中谁在说、话题为什么转到这里、读者凭什么能得出下一步结论。保留有用的专业概念，删去不影响选择的制作说明。核对事实、动作、数量、时序、依据强度与承诺。收到反馈时，按 [反馈修订](references/correction-propagation.md) 区分补充、修正和目标变化。局部改稿要保留仍有效的主张和比较对象，确保前后文仍能接上。
 4. **只读读者拿到的版本。** 暂时放下大纲、制作笔记和修改清单。检查原句和改句的主谓、动宾、修饰、指代和前后衔接，读对白时保留人物语气与有意省略。若审稿人要另造一句更清楚的话才能解释原文，核对这句话的依据，在授权范围内把缺的意思写回成稿。复读改动处及相邻内容，再对照来源检查有无损失。
 
-### 对客提案与管理层材料
+### 对客提案与管理决策简报
 
-动笔前先读 [核心规则](references/core-quality-gates.md) 和相应的 [对客提案](references/client-proposal-playbook.md) 或 [管理层报告](references/executive-report-register.md) 规则。生成、整稿重组或多次修改跑偏时加读 [整篇写作](references/whole-artifact-writing.md)。交给他人阅读的材料还要检查 [读者与披露范围](references/external-facing-check.md)。
+[演示稿关键页](references/deck-copy.md) 供 PPT 规划直接调用，完整审稿无需重复读取。
+
+需要说服客户采纳方案，或帮助管理者据此决策时，动笔前先读 [核心规则](references/core-quality-gates.md) 和相应的 [对客提案](references/client-proposal-playbook.md) 或 [管理层报告](references/executive-report-register.md) 规则。生成、整稿重组或多次修改跑偏时加读 [整篇写作](references/whole-artifact-writing.md)。交给他人阅读的材料还要检查 [读者与披露范围](references/external-facing-check.md)。
 
 - **区分观点和例子。** 哪个判断值得管理者知道？案例里哪一处差异支持它？让判断在读者找得到的位置出现。标题可以提问，也可以直接给出结论。操作示范、案例页可以用具体情境领起。
 - **连续读标题，再对照正文。** 同组标题围绕什么问题展开？每页增加了什么？需要承接的两页之间，前页的发现如何影响后页的选择？暂时遮住例子，看方案主张是否仍可辨认。放回例子，看证据是否真的支撑主张。这两次试读用来发现问题，保留有意的悬念、平行比较和固定页序。
@@ -59,55 +64,16 @@ Authorization follows the user's request and earlier decisions, not a required l
 
 Task modes:
 
-- **Direct answer**: give the judgment and the explanation the question calls for. Use the relevant quality checks directly for short answers.
+- **Draft a reply**. Address the intended recipient and ground the explanation in the supplied facts.
 - **Rewrite**: deliver the revised text, then brief notes only when useful.
 - **Generation**: establish purpose, reader, stance, evidence, and format before drafting.
 - **Voice/reference alignment**: extract only the requested dimensions before rewriting.
 - **Audit only**: identify problems and revision moves; do not silently replace the draft.
 - **Creative ideation**: filter generic directions internally; show the raw pool only when requested.
 
-## Routing Matrix
+## 按需选读
 
-### Foundation And Reading Order
-
-The shared task, scope, fidelity, and output rules in this entrypoint apply to every task. For factual or explanatory prose, also read `core-quality-gates.md` before drafting or substantive revision. For fiction, scenes, and dialogue, read the narrative or script reference as the foundation for expression and apply the shared final language pass. Use the core evidence rules for factual claims in narrative nonfiction or a factual commercial script. Explanatory-prose tests do not govern a scene's ambiguity, interiority, or dialogue.
-
-1. **Before composing:** read the foundation and the primary genre reference below. Add `whole-artifact-writing.md` for generation, authorized structural work, dense short copy, or revision drift; add reference/voice calibration when requested. Use `rewrite-playbook.md` for a substantial general rewrite or style extraction, not automatically for every genre.
-2. **Before editing a large artifact:** use `large-document-coverage.md` to inventory its required surfaces. Use `client-deck-narrative-gate.md` before drafting a multi-page client deck, including from an approved outline, or for authorized L3/L4 story repair. These govern coverage and structure without changing the chosen genre.
-3. **When feedback arrives:** use `correction-propagation.md` for a changed emphasis, rejected expression, pattern, or missed analogue. Reconsider which related passages and references are affected while retaining the current purpose and accepted improvements. This supplements the genre reference rather than replacing it.
-4. **Before delivery:** complete the draft-only self-edit and apply independent editing where useful, as above. For material handed to others, reapply `external-facing-check.md`. Consult `trace-patterns.json` only for residual surface issues after composition. Reuse guidance already read; reread affected references when the task or file changes.
-
-Read triggered guidance at the stage it governs; do not load every reference or impose a numerical cap. A long client proposal uses core, proposal, whole-work, and reader-fit guidance before composition, coverage for editing, and correction propagation after feedback. A social carousel uses social guidance; a local novel rewrite uses fiction and applicable correction guidance, not the proposal workflow.
-
-| Task condition | Primary reference | Add only when needed |
-| --- | --- | --- |
-| Nonfiction, product copy, email, translation, general rewrite | `references/core-quality-gates.md` | `references/rewrite-playbook.md` for long rewriting, generation, or voice extraction |
-| Social posts, 小红书图文/笔记/硬广, carousels, feed ads | `references/social-content-register.md` | `references/whole-artifact-writing.md` for generation or drift; reference calibration when actual examples are supplied |
-| Short-video-inspired social and marketing copy (短视频式社交与营销文案) | Current genre reference | [Short-form copy reference](references/short-form-social-marketing-copy.md) when the opening, progression, payoff, or path from audience interest to offer needs development |
-| Client proposal, sales material, strategy presentation | `references/client-proposal-playbook.md` | `references/client-deck-narrative-gate.md` for multi-page deck generation or authorized story repair |
-| Marketing, launch, KOC/KOS/UGC/community/search plan | `references/marketing-strategy-register.md` | Client-proposal reference when it must persuade a client |
-| Public whitepaper, case, industry report | `references/whitepaper-case-register.md` | Core quality and external-facing references |
-| Executive brief, management update, data conclusion | `references/executive-report-register.md` | Core quality reference |
-| Internal SOP, memo, handoff, meeting follow-up | `references/internal-ops-register.md` | Core quality reference |
-| Fiction, scene, dialogue, narrative nonfiction | `references/fiction-narrative-register.md` | Core quality only for factual claims in narrative nonfiction |
-| Character voice-over, vlog, audiovisual UGC/KOC/KOS scripts, TTS | `references/ugc-persona-script-register.md` | Large-document reference for script banks |
-| Reference draft/PDF/style requested | `references/reference-style-calibration.md` | The actual genre reference; borrow only requested dimensions |
-| Personal or brand voice requested | `references/rewrite-playbook.md` | `local/personal-voice-profile.md` when present; current samples override older profiles |
-| Creative directions, campaign ideas, slogans, topics | `references/creative-ideation-filter.md` | Relevant marketing or product evidence |
-| Generation, structural repair, dense short copy, or revision drift | Current genre reference | `references/whole-artifact-writing.md` for integrated decisions and whole-draft comparison |
-| Material handed to readers beyond this conversation | Current genre reference | `references/external-facing-check.md` before composition and at delivery |
-| More than one page/section or repeated blocks | Current genre reference | `references/large-document-coverage.md` and `scripts/audit_surfaces.py` |
-| Feedback shifts emphasis, rejects a phrase or identifies missed analogues | Current genre reference | `references/correction-propagation.md` |
-| Meaning is correct but residual AI surface remains | Current genre reference | `references/trace-patterns.json` as the final pass |
-
-Routing rules:
-
-- Choose the primary reference by the text's communicative job. Read conditional references in the order above; do not omit a triggered coverage, feedback, or external check merely to fit a numerical cap.
-- For local edits to proposals, use the proposal checks above within scope. Assessing a structural gap never grants permission to change page roles or order. For audits report findings without rewriting.
-- `ugc-persona-script-register.md` does not govern reports, proposals, articles, or emails.
-- Social finished copy uses `social-content-register.md`; a marketing plan uses `marketing-strategy-register.md`. Use the persona/script reference only when an actual speaker or audiovisual script needs it. Channel names and the term UGC alone do not determine the route.
-- When drafting or substantially revising social or marketing copy, consider the short-video-inspired type for unfamiliar audiences, including posts, carousels, feed ads, voice-over, and customer acquisition cases. Read its reference alongside the primary genre guidance when it fits. For marketing plans, apply it to content examples and creative briefs.
-- `fiction-narrative-register.md` overrides explanatory prose heuristics inside fiction.
+局部修辞直接按上文处理。说明性成稿按[事实与表达](references/core-quality-gates.md)核查依据，叙事按[叙事文体](references/fiction-narrative-register.md)保留视角和留白。面向他人交付时核对[读者与披露范围](references/external-facing-check.md)。整稿创作、结构调整、特定文体、长文或多轮修改按[文体与专项审读](references/writing-routes.md)选择对应段落，沿用已核实的要求。
 
 ## Conflict Priority
 

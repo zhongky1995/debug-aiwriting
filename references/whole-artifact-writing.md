@@ -31,11 +31,25 @@ The following are checks on decisions, not compulsory sections or public deliver
 | Social content / feed ad | Specific angle; reason to stop and continue; progression of recognition or information; payoff; supported offer when commercial | Coherent but unsurprising advice; repeated emotional paraphrases; page slots filled without movement; a generic pitch replacing the payoff |
 | Narrative / scene | Viewpoint and knowledge; pressure, choice, consequence; intended information or emotional movement | Attractive passages without scene movement, contradictory knowledge, or an unearned ending |
 
+Before choosing an example for an explanation, try stating the claim and its reason in your own words. Where would a first-time reader still ask “why does that follow?” Choose an example that makes that particular step easier to see. An urgent order can show why a familiar team starts sooner. To explain why a company needs ongoing support, the reader also needs to know what new work keeps arising. Save the urgent order for the timing comparison, or leave it out if explaining the order takes more work than explaining the idea directly. The finished piece can still open with an example.
+
 Professional criteria govern adequacy; personal preferences govern choices among adequate alternatives. Use annotated examples when supplied to calibrate why an editorial choice works; do not copy their facts or turn their shape into a universal standard.
 
 Judge completeness against the requested job. A finished episode can still leave an ad's offer unexplained; an organized service list can still leave a proposal's recommendation unjustified. On feedback such as “没头没尾”, identify which reader question or promised result remains unmet before adding background or an ending. A longer story, an added lesson, or a final sales paragraph may leave that same gap intact.
 
 An upstream result must constrain drafting: each essential passage has a job and material supporting it, or an identified fictional function within creative authorization. Not every source item must appear. If material contradicts the intended claim, revise the claim; if a section has no job, remove or reorganize it within scope. Do not hide either failure under smoother language. If the required repair exceeds authorization, complete permitted edits and identify the remaining issue.
+
+## Explanation And Argument
+
+独立写文章、课程正文或讨论稿时，从读者已经知道的事写起。试着直接向这位读者讲清最难理解的那一步。能独立读懂的回答就可以留作正文。疑问帮助作者发现哪里需要解释，无须把文章写成问答，也不用让委托人逐段提问。
+
+已有讨论时，把双方讲得最清楚的段落当作候选底稿。按最终读者的身份调整人称、指代和背景，保留让人改变看法的那次比较、追问或纠正。区分谁提出设想、谁赞同、什么仍待验证。不能把模型的建议写成当事人的决定。用户要求原文选编时尊重原文。
+
+对支撑全文的关键推断，试想前面的事实都成立，后面的结论仍可能不成立吗？如果想得到合理的反例，找出什么条件会让结果不同。材料能解释的，写出差别怎样影响结果。缺少决定性事实时，说明目前能判断到哪一步，什么信息会改变判断。只在需要用户补充时指出具体缺口和用途，其余照常完成。
+
+例如，图书馆延长了周末开放时间，周末借书量也增加了。有人可能只是把工作日的借书安排挪到了周六。要判断读者总共是否借了更多书，就得连工作日一起看。即使全周借阅量没变，延时也可能方便了上班族。选哪一个结果来讨论，取决于延时原本要解决什么问题。
+
+编成页面时，从读者看到的标题、正文和图表里找出关键判断的理由。若原先能讲清的解释只剩标题或结论，把起作用的那句话放回读者需要它的位置。版面紧时优先省去重复总结。
 
 ## Integrated Composition At The Requested Length
 

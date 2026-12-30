@@ -1,7 +1,7 @@
 interface:
   display_name: "Debug AI Writing"
-  short_description: "提炼有依据的观点，理清信息主次与前后逻辑，写出符合读者和场合的自然中文"
-  default_prompt: "使用 $debug-aiwriting 按读者和文体检查内容、信息主次与表达，在约定范围内保留事实、判断和必要条件，直接交付可用的中文成稿。"
+  short_description: "撰写与审校中文成稿，保留原意、事实和语气，理清表达与论证"
+  default_prompt: "请用 $debug-aiwriting 按读者、场合和授权范围撰写或审校中文稿件，保留事实、必要条件和原有声音。"
 
 policy:
   allow_implicit_invocation: true

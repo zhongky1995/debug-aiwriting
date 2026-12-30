@@ -87,8 +87,9 @@
 | 任务 | 主要检查 | 参考文件 |
 | --- | --- | --- |
 | 通用说明性写作 | 责任关系、证据、语域和自然中文 | `references/core-quality-gates.md` |
+| 独立论证与讨论整理成文 | 未参与讨论的读者能否弄懂关键判断的依据和条件 | [解释与论证](references/whole-artifact-writing.md#explanation-and-argument) |
 | 长文改写与生成 | 结构、节奏、口吻和具体程度 | `references/rewrite-playbook.md` |
-| 客户方案与策略稿 | 客户问题、判断、机制、执行证据 | `references/client-proposal-playbook.md` |
+| 客户方案与对客策略稿 | 客户问题、判断、机制、执行证据 | `references/client-proposal-playbook.md` |
 | 营销策划 | 目标、策略、角色、节点、平台与验收 | `references/marketing-strategy-register.md` |
 | 社媒图文与信息流广告 | 选题切口、阅读推进、读者收获与真实商业承接 | `references/social-content-register.md` |
 | 白皮书与案例 | 行业价值、证据层级、可摘用表达 | `references/whitepaper-case-register.md` |
@@ -191,6 +192,8 @@ python3 scripts/validate_behavior_cases.py
 
 `natural-unmarked-*` 用完整段落检查未被点名的搭配问题、改稿中保留句的漏检、正常抽象表达和技术关系的保留，以及连续正文生成。运行这类行为测试时，只向写作执行者提供 `request`、`source` 和 skill；用例标题、检查项与预期改法留给评审。评审应读实际文本，核对事实与关系，不以修改说明或命中词数代替判断。对比版本时使用同一组输入、独立上下文，并隐去版本身份；少量样本用于发现具体失误，不能当作稳定通过率。
 
+`same-material-*` 用同一份材料分别委托撰写答复、独立讨论稿和 HTML。每次只给执行者该题的请求、材料和技能。评阅者先凭读者能看到的成品复述结论、理由及条件，再与材料核对，尤其留意哪个原因在变成正式文稿后消失了。另用 `first-draft-no-dialogue` 检查无人追问时能否讲清，用 `familiar-options-decision` 检查短简报是否被过度展开。
+
 验证独立审读时，写作者先提交初稿。另一个 Agent 只拿初稿和审读要求，在副本中直接改正文。比较初稿与实际交付稿时，核对病句、指代和动作衔接是否修好，再用原材料检查审读有没有改坏事实、行动或人物口吻。
 
 多轮行为对照应保留修改前的完整有效文件，包括相关未提交改动。向写作执行者只提供任务、原材料和对应 skill；使用不透露诊断的用例编号，未来反馈逐轮发送。修改前后在独立上下文中采用相同的可见模型设置，每个多轮任务在自己的会话中继续。评审阅读原材料与实际各轮输出，隐去版本身份，分别记录具体收益、退化和未确认项。结构与字符串校验另行报告；样本未实际执行就标为未执行，不能根据用例条目数推算通过次数。
@@ -276,6 +279,10 @@ debug-aiwriting/
     ├── correction-propagation.md
     └── personal-voice-profile-example.md
 ```
+
+## 参考与致谢
+
+表层痕迹目录参考了 [op7418/humanizer-zh](https://github.com/op7418/humanizer-zh)、[blader/humanizer](https://github.com/blader/humanizer) 和 [Wikipedia: Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing) 的问题分类；材料充足度、段落推进和自然中文形状检查参考了 [KKKKhazix/human-writing](https://github.com/KKKKhazix/human-writing) 的公开思路，并按多场景改写需求重新实现。`debug-aiwriting` 不采用“默认增加第一人称、幽默、混乱感”的做法，也不会为了具体而补写原稿没有的事实；同时不采用全局禁用冒号、破折号、转折句式或专业术语的规则。
 
 ## License
 
